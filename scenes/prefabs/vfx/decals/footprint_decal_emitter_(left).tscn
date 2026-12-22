@@ -1,0 +1,42 @@
+[gd_scene load_steps=10 format=3 uid="uid://cq15w21o505c5"]
+
+[ext_resource type="Script" uid="uid://djbo86c26gttk" path="res://src/scripts/components/emitters/footprint_decal_emitter.gd" id="1_jb2ey"]
+[ext_resource type="Script" uid="uid://d4hutgvtceabm" path="res://src/scripts/data/blueprint/decal/decal_render_profile.gd" id="2_751kj"]
+[ext_resource type="Texture2D" uid="uid://l5n6fet12bi7" path="res://assets/textures/footprints/left_foot_012.png" id="3_ny0u3"]
+[ext_resource type="Script" uid="uid://bryo5e0fskba7" path="res://src/scripts/data/blueprint/decal/decal_effect_blueprint.gd" id="4_myvlx"]
+[ext_resource type="Script" uid="uid://buc6kmw7p1a6e" path="res://src/scripts/data/surface/surface_decal_effect_set.gd" id="5_1kmh7"]
+
+[sub_resource type="Gradient" id="Gradient_tdvgi"]
+offsets = PackedFloat32Array(0.986711, 1)
+colors = PackedColorArray(1, 1, 1, 0.784314, 1, 1, 1, 0)
+
+[sub_resource type="Resource" id="Resource_8vs2n"]
+script = ExtResource("2_751kj")
+depth = 0.1
+texture = ExtResource("3_ny0u3")
+metadata/_custom_type_script = "uid://d4hutgvtceabm"
+
+[sub_resource type="Resource" id="Resource_tdvgi"]
+script = ExtResource("4_myvlx")
+size = Vector2(0.25, 0.25)
+expires = true
+lifetime = 60.0
+color_over_life = true
+color_gradient = SubResource("Gradient_tdvgi")
+render_profile = SubResource("Resource_8vs2n")
+metadata/_custom_type_script = "uid://bryo5e0fskba7"
+
+[sub_resource type="Resource" id="Resource_ycr6v"]
+script = ExtResource("5_1kmh7")
+default = Array[Resource]([SubResource("Resource_tdvgi")])
+dirt = Array[Resource]([])
+wood = Array[Resource]([])
+metal = Array[Resource]([])
+body = Array[Resource]([])
+metadata/_custom_type_script = "uid://buc6kmw7p1a6e"
+
+[node name="FootprintDecalEmitter (Left)" type="Node3D" node_paths=PackedStringArray("foot_probe")]
+script = ExtResource("1_jb2ey")
+decal_set = SubResource("Resource_ycr6v")
+foot_probe = NodePath("")
+metadata/_custom_type_script = "uid://djbo86c26gttk"

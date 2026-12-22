@@ -1,0 +1,7 @@
+
+enum AmmoVariant {
+	STANDARD,
+	INCENDIARY,
+	PIERCING,
+	EXPLOSIVE,
+}

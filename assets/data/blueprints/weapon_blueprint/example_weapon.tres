@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WeaponBlueprint" load_steps=2 format=3 uid="uid://c8k4m813d6xl0"]
+
+[ext_resource type="Script" uid="uid://cbdkte04prg67" path="res://src/scripts/data/blueprint/equipment_blueprint/weapon_blueprint.gd" id="1_dbkpt"]
+
+[resource]
+script = ExtResource("1_dbkpt")
+damage = 0
+destruction = 0.0
+destruction_stencil = Dictionary[int, Texture2D]({})
+fire_modes = null
+rounds_per_minute = 0
+projectile_type = null
+projectile_count = 0
+animation_equip_playback_scale = 1.0
+animation_unequip_playback_scale = 1.0
+metadata/_custom_type_script = "uid://cbdkte04prg67"

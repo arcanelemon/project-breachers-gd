@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="MeleeBlueprint" load_steps=13 format=3 uid="uid://bdfkpysb8u6uy"]
+
+[ext_resource type="Script" uid="uid://cu07xsrjra67q" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_attack_profile.gd" id="1_de8it"]
+[ext_resource type="Script" uid="uid://dgo450puoriu0" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_pattern_profile.gd" id="1_xmj7s"]
+[ext_resource type="Script" uid="uid://6nputctguw3x" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_block_profile.gd" id="2_7aki4"]
+[ext_resource type="Script" uid="uid://bq2jgn5qquapo" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_strike_profile.gd" id="2_i6ebf"]
+[ext_resource type="Script" uid="uid://dsn8wvso010h" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_parry_profile.gd" id="3_xmj7s"]
+[ext_resource type="Script" uid="uid://ttm3k7xvgnh0" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_blueprint.gd" id="4_i6ebf"]
+
+[sub_resource type="Resource" id="Resource_cfyl5"]
+script = ExtResource("2_i6ebf")
+strike_window = Vector2(0, 0)
+input_window = Vector2(0, 0)
+animation_name = ""
+animation_playback_scale = 1.0
+metadata/_custom_type_script = "uid://bq2jgn5qquapo"
+
+[sub_resource type="Resource" id="Resource_2ic33"]
+script = ExtResource("2_i6ebf")
+strike_window = Vector2(0, 0)
+input_window = Vector2(0, 0)
+animation_name = ""
+animation_playback_scale = 1.0
+metadata/_custom_type_script = "uid://bq2jgn5qquapo"
+
+[sub_resource type="Resource" id="Resource_owglu"]
+script = ExtResource("1_xmj7s")
+pattern_delay = 0.0
+is_looping = true
+strike_pattern = Array[ExtResource("2_i6ebf")]([SubResource("Resource_cfyl5"), SubResource("Resource_2ic33")])
+metadata/_custom_type_script = "uid://dgo450puoriu0"
+
+[sub_resource type="Resource" id="Resource_ilg4x"]
+script = ExtResource("1_de8it")
+damage = 0.0
+pips_damage = 0.0
+destruction = 1.0
+windup_duration = 0.0
+pattern = SubResource("Resource_owglu")
+metadata/_custom_type_script = "uid://cu07xsrjra67q"
+
+[sub_resource type="Resource" id="Resource_dbxb4"]
+script = ExtResource("2_7aki4")
+windup_duration = 0.0
+reset_delay = 0.0
+duration = 0.0
+effective_angle = 0.0
+chip_min = 0.0
+chip_max = 0.0
+pips = 0
+pip_regen_rate = 0.0
+stagger_duration = 0.0
+metadata/_custom_type_script = "uid://6nputctguw3x"
+
+[sub_resource type="Resource" id="Resource_53iff"]
+script = ExtResource("3_xmj7s")
+enabled = false
+window = Vector2(0, 0)
+metadata/_custom_type_script = "uid://dsn8wvso010h"
+
+[resource]
+script = ExtResource("4_i6ebf")
+attack_profile = SubResource("Resource_ilg4x")
+block_profile = SubResource("Resource_dbxb4")
+parry_profile = SubResource("Resource_53iff")
+animation_equip_playback_scale = 1.0
+animation_unequip_playback_scale = 1.0
+metadata/_custom_type_script = "uid://ttm3k7xvgnh0"

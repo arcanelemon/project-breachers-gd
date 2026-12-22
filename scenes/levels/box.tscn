@@ -1,0 +1,111 @@
+[gd_scene format=3 uid="uid://c2gasknb4lefg"]
+
+[ext_resource type="Material" uid="uid://bi4s6yphywoex" path="res://assets/materials/grid/dark_grid_mat.tres" id="1_a6ew2"]
+[ext_resource type="PackedScene" uid="uid://f0shd1qykp6l" path="res://scenes/prefabs/character/local_player.tscn" id="2_njd46"]
+[ext_resource type="Script" uid="uid://mxycack8pdgg" path="res://src/scripts/components/transform/follower_transform_3d.gd" id="3_3chue"]
+[ext_resource type="PackedScene" uid="uid://nx2im4lswudq" path="res://scenes/prefabs/character/dummy.tscn" id="4_py87s"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_3chue"]
+sky_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+ground_horizon_color = Color(0.662243, 0.671743, 0.686743, 1)
+
+[sub_resource type="Sky" id="Sky_py87s"]
+sky_material = SubResource("ProceduralSkyMaterial_3chue")
+
+[sub_resource type="Environment" id="Environment_v8jyq"]
+background_mode = 2
+sky = SubResource("Sky_py87s")
+ambient_light_source = 2
+ambient_light_color = Color(0.37716243, 0.3771626, 0.3771625, 1)
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_hvp4a"]
+material = ExtResource("1_a6ew2")
+size = Vector2(25, 25)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a6ew2"]
+size = Vector3(25, 0, 25)
+
+[node name="Box" type="Node3D" unique_id=1683270895]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1835305096]
+environment = SubResource("Environment_v8jyq")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1286163900]
+transform = Transform3D(1, 0, 0, 0, -4.3711385e-08, 0.99999994, 0, -0.99999994, -4.3711385e-08, 0, 0, 0)
+light_energy = 0.5
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1064394305]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1022746251]
+mesh = SubResource("PlaneMesh_hvp4a")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=59259724]
+shape = SubResource("BoxShape3D_a6ew2")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="StaticBody3D" unique_id=18516492]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 12.5, 12.5, 0)
+mesh = SubResource("PlaneMesh_hvp4a")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" unique_id=1838153050]
+transform = Transform3D(-4.37114e-08, -1, 0, 1, -4.37114e-08, 0, 0, 0, 1, 12.5, 12.5, 0)
+shape = SubResource("BoxShape3D_a6ew2")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="StaticBody3D" unique_id=314679996]
+transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, -12.5, 12.5, 0)
+mesh = SubResource("PlaneMesh_hvp4a")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D" unique_id=1232358377]
+transform = Transform3D(-4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 0, 1, -12.5, 12.5, 0)
+shape = SubResource("BoxShape3D_a6ew2")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="StaticBody3D" unique_id=1877188923]
+transform = Transform3D(1.91069e-15, -4.37114e-08, -1, -1, -4.37114e-08, 0, -4.37114e-08, 1, -4.37114e-08, 0, 12.5, -12.5)
+mesh = SubResource("PlaneMesh_hvp4a")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D" unique_id=994935220]
+transform = Transform3D(1.91069e-15, -4.37114e-08, -1, -1, -4.37114e-08, 0, -4.37114e-08, 1, -4.37114e-08, 0, 12.5, -12.5)
+shape = SubResource("BoxShape3D_a6ew2")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="StaticBody3D" unique_id=2140827388]
+transform = Transform3D(1.91069e-15, -4.37114e-08, 1, -1, -4.37114e-08, 0, 4.37114e-08, -1, -4.37114e-08, 0, 12.5, 12.5)
+mesh = SubResource("PlaneMesh_hvp4a")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="StaticBody3D" unique_id=907417864]
+transform = Transform3D(1.91069e-15, -4.37114e-08, 1, -1, -4.37114e-08, 0, 4.37114e-08, -1, -4.37114e-08, 0, 12.5, 12.5)
+shape = SubResource("BoxShape3D_a6ew2")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="StaticBody3D" unique_id=240235581]
+transform = Transform3D(-1, 8.74228e-08, 0, -8.74228e-08, -1, 0, 0, 0, 1, 0, 25, 0)
+mesh = SubResource("PlaneMesh_hvp4a")
+skeleton = NodePath("../..")
+
+[node name="CollisionShape3D6" type="CollisionShape3D" parent="StaticBody3D" unique_id=627564864]
+transform = Transform3D(-1, 8.74228e-08, 0, -8.74228e-08, -1, 0, 0, 0, 1, 0, 25, 0)
+shape = SubResource("BoxShape3D_a6ew2")
+
+[node name="Dummy" parent="." unique_id=382403735 instance=ExtResource("4_py87s")]
+transform = Transform3D(-0.99999994, -5.9604645e-08, -8.940697e-08, -2.9802322e-08, 0.99999994, 0, 7.4505806e-08, -2.9802322e-08, -0.9999999, 4.7683716e-07, 4.7683716e-07, 8.946392)
+
+[node name="Follow Cam" type="Node3D" parent="." unique_id=43155360 node_paths=PackedStringArray("target")]
+process_mode = 4
+transform = Transform3D(0.744336, -0.499805, 0.442899, 0, 0.663215, 0.748429, -0.667805, -0.557082, 0.493655, 4.09753, 6.92417, 4.5671)
+script = ExtResource("3_3chue")
+target = NodePath("../Player/Motor")
+maintain_position_offset = true
+_rotation = false
+_scale = false
+metadata/_custom_type_script = "uid://mxycack8pdgg"
+
+[node name="Camera3D" type="Camera3D" parent="Follow Cam" unique_id=1120472170]
+current = true
+
+[node name="Player" parent="." unique_id=288932354 instance=ExtResource("2_njd46")]
+
+[editable path="Player"]

@@ -1,0 +1,2 @@
+class_name NavigationProbe
+extends Area3D

@@ -1,0 +1,5 @@
+
+enum GuardMode {
+	BLOCK,
+	PARRY,
+}

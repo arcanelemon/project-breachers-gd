@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="AudioSettings" load_steps=2 format=3 uid="uid://dflf21t8tdcuo"]
+
+[ext_resource type="Script" uid="uid://8hayis8m161t" path="res://src/scripts/data/settings/audio_settings.gd" id="1_0n4et"]
+
+[resource]
+script = ExtResource("1_0n4et")
+metadata/_custom_type_script = "uid://8hayis8m161t"

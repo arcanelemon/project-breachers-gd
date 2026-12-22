@@ -1,0 +1,8 @@
+
+enum EquipSlot {
+	PRIMARY,
+	SECONDARY,
+	MELEE,
+	GADGET,
+	CONSUMABLE,
+}

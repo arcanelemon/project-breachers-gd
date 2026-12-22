@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ControlSettings" load_steps=3 format=3 uid="uid://ejef5vl4l83k"]
+
+[ext_resource type="Script" uid="uid://cs5jpn834dd50" path="res://src/scripts/data/settings/key_binding.gd" id="1_mju52"]
+[ext_resource type="Script" uid="uid://ds5oemrunxhg4" path="res://src/scripts/data/settings/control_settings.gd" id="1_xb6gp"]
+
+[resource]
+script = ExtResource("1_xb6gp")
+aim_mode = 0
+lean_mode = 0
+crouch_mode = 0
+walk_mode = 0
+mouse_sensitivity_x = 12.0
+mouse_sensitivity_y = 12.0
+mouse_invert_pitch = false
+key_bindings = Array[ExtResource("1_mju52")]([])
+metadata/_custom_type_script = "uid://ds5oemrunxhg4"

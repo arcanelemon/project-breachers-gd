@@ -1,0 +1,8 @@
+
+enum DamageResult {
+	CONFIRMED,
+	BLOCKED,
+	PARRIED,
+	IGNORED,
+	UNKNOWN,
+}

@@ -1,0 +1,2 @@
+class_name AnimationController
+extends Node3D

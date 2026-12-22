@@ -1,0 +1,57 @@
+0.0.0
+---- PROTOTYHPE PHASE
+Movement system
+Equipment system
+
+Explosive system
+penetration system
+damage system
+health system
+
+Enemy prototyping
+
+flash/splinter nades
+
+ATK Shotgun
+ATK Mp5 (heavy)
+ATK Pistol
+ATK Revolver
+ATK Ballisti Shield
+ATK Disposable Roket
+ATK Breahing Charge
+ATK Grenade Launher
+
+Breah n Clear mode
+
+---- PITCH PHASE
+
+0.0.1
+ATK AK (normal)
+ATK Mp5 (normal)
+ATK Lane (laser)
+
+emote system
+ping system
+voie lines
+ontroller/gameplay options
+
+
+Enemy AI
+Peer to peer Co-op
+Suppression System
+
+Boarding pod "Wyrm Tooth"
+Boarding intro
+Test Map
+Main menu
+
+---- NEXT STEPS or POST EARLY ACCESS
+ATK Heartbeat sensor
+ATK DMR
+ATK HandCannon
+ATK Flamethrower
+
+Gamemodes
+- 
+
+ATK vs DEF Multiplayer

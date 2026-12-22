@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="AccessabilitySettings" load_steps=2 format=3 uid="uid://ck65ocfw3dgx0"]
+
+[ext_resource type="Script" uid="uid://6dqglbwym17o" path="res://src/scripts/data/settings/accessability_settings.gd" id="1_0ogts"]
+
+[resource]
+script = ExtResource("1_0ogts")
+metadata/_custom_type_script = "uid://6dqglbwym17o"

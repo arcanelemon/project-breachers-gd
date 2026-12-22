@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bi4s6yphywoex"]
+
+[ext_resource type="Texture2D" uid="uid://c8nu4f62s3rkn" path="res://assets/textures/grid/Dark/texture_06.png" id="1_ecarb"]
+
+[resource]
+albedo_texture = ExtResource("1_ecarb")
+uv1_triplanar = true
+uv1_world_triplanar = true

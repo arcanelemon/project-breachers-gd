@@ -1,0 +1,33 @@
+# Spawn
+ak - long
+ar concusive - long
+pistol - compact
+revolver - long
+chain revolver - long
+mp5 (heavy) - compact
+mp5 (standard) - compact
+pump shotgun - shotgun
+shorty - shotgun
+lever action - compact? 
+~~laser musket~~ (future?)
+
+grenade launcher
+shield
+light breach (circle)
+heartbeat
+flamer
+
+~~disposable launcher~~ (future)
+~~heavy breach~~ (future) (rectangle)
+
+smoke nade
+flash nade
+splinter nade
+flame nade
+
+# Map only
+mac 10 - compact (frequent)
+tec 9 - compact (frequent)
+double  - shotgun (frequent)
+LMG - long (rare)
+hand cannon - long (rare)

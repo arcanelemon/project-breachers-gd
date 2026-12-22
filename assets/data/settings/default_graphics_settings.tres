@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="GraphicsSettings" load_steps=2 format=3 uid="uid://cxmlrrha62cmw"]
+
+[ext_resource type="Script" uid="uid://roycok8wuh66" path="res://src/scripts/data/settings/graphics_settings.gd" id="1_k8vcn"]
+
+[resource]
+script = ExtResource("1_k8vcn")
+metadata/_custom_type_script = "uid://roycok8wuh66"

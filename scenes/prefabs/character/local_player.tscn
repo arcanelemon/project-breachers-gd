@@ -1,0 +1,238 @@
+[gd_scene format=3 uid="uid://f0shd1qykp6l"]
+
+[ext_resource type="Script" uid="uid://d0xjylogw3llx" path="res://src/scripts/entity/player/player_controller.gd" id="1_id2wb"]
+[ext_resource type="Script" uid="uid://cprnstlgo8gde" path="res://src/scripts/components/interaction/interactor.gd" id="3_1134h"]
+[ext_resource type="Script" uid="uid://bvoouvdib1tow" path="res://src/scripts/entity/player/player_motor.gd" id="4_chip7"]
+[ext_resource type="Script" uid="uid://dsg28bfh1qfpj" path="res://src/scripts/components/navigation/ground_probe.gd" id="5_8dt4g"]
+[ext_resource type="Script" uid="uid://cmr3q8kceix6k" path="res://src/scripts/components/navigation/head_probe.gd" id="6_j34q3"]
+[ext_resource type="Script" uid="uid://bhcoewetu5icp" path="res://src/scripts/entity/player/player_ground_state.gd" id="8_frhsh"]
+[ext_resource type="Script" uid="uid://c002xbo5mleif" path="res://src/scripts/entity/player/player_stance.gd" id="9_2pf1b"]
+[ext_resource type="Script" uid="uid://ccqwmhsov0dh4" path="res://src/scripts/entity/player/player_movement_modifier.gd" id="10_3kdkt"]
+[ext_resource type="Script" uid="uid://dqa1k3mapvgou" path="res://src/scripts/entity/player/player_posture.gd" id="11_1baei"]
+[ext_resource type="Script" uid="uid://cahwgl65yq0nn" path="res://src/scripts/entity/player/player_air_state.gd" id="12_rqai5"]
+[ext_resource type="Script" uid="uid://mxycack8pdgg" path="res://src/scripts/components/transform/follower_transform_3d.gd" id="15_o487p"]
+[ext_resource type="Script" uid="uid://b7nrswnl12k8p" path="res://src/scripts/entity/player/player_view.gd" id="16_57y3j"]
+[ext_resource type="PackedScene" uid="uid://bstnv2wf828gy" path="res://assets/models/character/default/default-fp-legs.glb" id="17_rl0pa"]
+[ext_resource type="Script" uid="uid://cwmvwhaqwufhy" path="res://src/scripts/entity/player/player_camera.gd" id="17_wffyi"]
+[ext_resource type="PackedScene" uid="uid://cq15w21o505c5" path="res://scenes/prefabs/vfx/decals/footprint_decal_emitter_(left).tscn" id="19_516py"]
+[ext_resource type="PackedScene" uid="uid://csj4f0lnideb2" path="res://assets/models/character/default/default-fp-arms.glb" id="21_rpl17"]
+[ext_resource type="Script" uid="uid://djbo86c26gttk" path="res://src/scripts/components/emitters/footprint_decal_emitter.gd" id="25_vncml"]
+[ext_resource type="Script" uid="uid://d4hutgvtceabm" path="res://src/scripts/data/blueprint/decal/decal_render_profile.gd" id="26_6o7ft"]
+[ext_resource type="Script" uid="uid://bryo5e0fskba7" path="res://src/scripts/data/blueprint/decal/decal_effect_blueprint.gd" id="28_atcjp"]
+[ext_resource type="Script" uid="uid://buc6kmw7p1a6e" path="res://src/scripts/data/surface/surface_decal_effect_set.gd" id="29_r4uf7"]
+[ext_resource type="Texture2D" uid="uid://cpqlhr4kyyuh0" path="res://assets/textures/footprints/right_foot_012.png" id="30_jtb87"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_2e0mj"]
+friction = 0.0
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xanak"]
+margin = 0.0
+
+[sub_resource type="Resource" id="Resource_k7j0p"]
+script = ExtResource("10_3kdkt")
+metadata/_custom_type_script = "uid://ccqwmhsov0dh4"
+
+[sub_resource type="Resource" id="Resource_mswyo"]
+script = ExtResource("11_1baei")
+metadata/_custom_type_script = "uid://dqa1k3mapvgou"
+
+[sub_resource type="Resource" id="Resource_qv48f"]
+script = ExtResource("9_2pf1b")
+name = "default"
+wants_crouch = 2
+wants_walk = 2
+posture = SubResource("Resource_mswyo")
+movement_modifier = SubResource("Resource_k7j0p")
+metadata/_custom_type_script = "uid://c002xbo5mleif"
+
+[sub_resource type="Resource" id="Resource_hllsx"]
+script = ExtResource("10_3kdkt")
+speed_mult = 0.7
+metadata/_custom_type_script = "uid://ccqwmhsov0dh4"
+
+[sub_resource type="Resource" id="Resource_h6hdx"]
+script = ExtResource("11_1baei")
+height_mult = 0.6
+metadata/_custom_type_script = "uid://dqa1k3mapvgou"
+
+[sub_resource type="Resource" id="Resource_xomq2"]
+script = ExtResource("9_2pf1b")
+name = "crouch"
+wants_crouch = 1
+wants_walk = 2
+posture = SubResource("Resource_h6hdx")
+movement_modifier = SubResource("Resource_hllsx")
+metadata/_custom_type_script = "uid://c002xbo5mleif"
+
+[sub_resource type="Resource" id="Resource_m4gsh"]
+script = ExtResource("10_3kdkt")
+speed_mult = 0.6
+metadata/_custom_type_script = "uid://ccqwmhsov0dh4"
+
+[sub_resource type="Resource" id="Resource_hy8da"]
+script = ExtResource("9_2pf1b")
+name = "crouch_walk"
+wants_crouch = 1
+wants_walk = 1
+posture = SubResource("Resource_h6hdx")
+movement_modifier = SubResource("Resource_m4gsh")
+metadata/_custom_type_script = "uid://c002xbo5mleif"
+
+[sub_resource type="Resource" id="Resource_4lufr"]
+script = ExtResource("10_3kdkt")
+speed_mult = 0.7
+metadata/_custom_type_script = "uid://ccqwmhsov0dh4"
+
+[sub_resource type="Resource" id="Resource_4tnep"]
+script = ExtResource("9_2pf1b")
+name = "walk"
+wants_crouch = 2
+wants_walk = 1
+posture = SubResource("Resource_mswyo")
+movement_modifier = SubResource("Resource_4lufr")
+metadata/_custom_type_script = "uid://c002xbo5mleif"
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wnx3q"]
+
+[sub_resource type="Gradient" id="Gradient_tdvgi"]
+offsets = PackedFloat32Array(0.986711, 1)
+colors = PackedColorArray(1, 1, 1, 0.784314, 1, 1, 1, 0)
+
+[sub_resource type="Resource" id="Resource_ehrg5"]
+script = ExtResource("26_6o7ft")
+depth = 0.1
+texture = ExtResource("30_jtb87")
+metadata/_custom_type_script = "uid://d4hutgvtceabm"
+
+[sub_resource type="Resource" id="Resource_6svhk"]
+script = ExtResource("28_atcjp")
+size = Vector2(0.25, 0.25)
+lifetime = 60.0
+color_over_life = true
+color_gradient = SubResource("Gradient_tdvgi")
+render_profile = SubResource("Resource_ehrg5")
+metadata/_custom_type_script = "uid://bryo5e0fskba7"
+
+[sub_resource type="Resource" id="Resource_5f7ry"]
+script = ExtResource("29_r4uf7")
+default = Array[Resource]([SubResource("Resource_6svhk")])
+metadata/_custom_type_script = "uid://buc6kmw7p1a6e"
+
+[node name="Local Player" type="Node3D" unique_id=382403735]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="Controller" type="Node3D" parent="." unique_id=1381588864 node_paths=PackedStringArray("motor", "interactor")]
+script = ExtResource("1_id2wb")
+motor = NodePath("../Motor")
+interactor = NodePath("../Interactor")
+
+[node name="Interactor" type="Node3D" parent="." unique_id=12501133 node_paths=PackedStringArray("probe")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+script = ExtResource("3_1134h")
+probe = NodePath("../ViewRig/PlayerView/FocusProbe")
+
+[node name="Motor" type="RigidBody3D" parent="." unique_id=1091249938 node_paths=PackedStringArray("ground_probe", "head_probe", "collision_shape", "orientation")]
+collision_layer = 4
+collision_mask = 3
+axis_lock_angular_x = true
+axis_lock_angular_y = true
+axis_lock_angular_z = true
+physics_material_override = SubResource("PhysicsMaterial_2e0mj")
+script = ExtResource("4_chip7")
+state_root = NodePath("State")
+ground_probe = NodePath("Attachments/GroundProbe")
+head_probe = NodePath("Attachments/HeadProbe")
+collision_shape = NodePath("CollisionShape3D")
+orientation = NodePath("../ViewRig/PlayerView")
+
+[node name="Attachments" type="Node3D" parent="Motor" unique_id=1083896227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+
+[node name="GroundProbe" type="ShapeCast3D" parent="Motor/Attachments" unique_id=1393253693]
+shape = SubResource("SphereShape3D_xanak")
+target_position = Vector3(0, -0.51, 0)
+script = ExtResource("5_8dt4g")
+
+[node name="HeadProbe" type="ShapeCast3D" parent="Motor/Attachments" unique_id=1126672560]
+shape = SubResource("SphereShape3D_xanak")
+target_position = Vector3(0, 0.51, 0)
+script = ExtResource("6_j34q3")
+
+[node name="ViewAnchor" type="Node3D" parent="Motor/Attachments/HeadProbe" unique_id=1331896328]
+transform = Transform3D(1, 0, -2.98023e-08, 0, 1, 0, 2.98023e-08, 0, 1, 0, 0, 0)
+
+[node name="State" type="Node3D" parent="Motor" unique_id=2026973649]
+
+[node name="GroundState" type="Node3D" parent="Motor/State" unique_id=811154623]
+script = ExtResource("8_frhsh")
+max_speed = 4.0
+acceleration = 2.0
+deceleration = 5.0
+strafe_factor = 1.0
+back_factor = 1.0
+stances = Array[ExtResource("9_2pf1b")]([SubResource("Resource_qv48f"), SubResource("Resource_xomq2"), SubResource("Resource_hy8da"), SubResource("Resource_4tnep")])
+
+[node name="AirState" type="Node3D" parent="Motor/State" unique_id=511872849]
+script = ExtResource("12_rqai5")
+max_speed = 4.0
+acceleration = 2.0
+strafe_factor = 1.0
+back_factor = 1.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Motor" unique_id=2008414971]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_wnx3q")
+
+[node name="ViewRig" type="Node3D" parent="." unique_id=606245456 node_paths=PackedStringArray("target")]
+physics_interpolation_mode = 2
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+script = ExtResource("15_o487p")
+target = NodePath("../Motor/Attachments/HeadProbe/ViewAnchor")
+shrink_constant = 100.0
+_rotation = false
+_scale = false
+
+[node name="PlayerView" type="Node3D" parent="ViewRig" unique_id=1256108621 node_paths=PackedStringArray("motor")]
+script = ExtResource("16_57y3j")
+motor = NodePath("../../Motor")
+
+[node name="PlayerCamera" type="Camera3D" parent="ViewRig/PlayerView" unique_id=607775044]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.052601e-10, -0.126181, -0.010354966)
+fov = 90.0
+script = ExtResource("17_wffyi")
+
+[node name="FocusProbe" type="RayCast3D" parent="ViewRig/PlayerView" unique_id=1567985958]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, -1, 0, 1, -4.37114e-08, 1.7811615e-08, -0.126181, -0.20374107)
+collision_mask = 32
+hit_back_faces = false
+collide_with_areas = true
+
+[node name="default-fp-arms" parent="ViewRig/PlayerView" unique_id=1794072575 instance=ExtResource("21_rpl17")]
+transform = Transform3D(-1, 0, -8.7422784e-08, 0, 1, 0, 8.7422784e-08, 0, -1, 0, -0.13179576, 0)
+
+[node name="BodyRig" type="Node3D" parent="." unique_id=2043577310 node_paths=PackedStringArray("target")]
+physics_interpolation_mode = 2
+script = ExtResource("15_o487p")
+target = NodePath("../Motor")
+shrink_constant = 100.0
+_scale = false
+
+[node name="FootprintDecalEmitter (Left)" parent="BodyRig" unique_id=1642071054 instance=ExtResource("19_516py")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.3734998e-08, 0, -0.000294)
+
+[node name="FootprintDecalEmitter (Right)" type="Node3D" parent="BodyRig" unique_id=189158880]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.3734998e-08, 0, -0.000294)
+script = ExtResource("25_vncml")
+decal_set = SubResource("Resource_5f7ry")
+metadata/_custom_type_script = "uid://djbo86c26gttk"
+
+[node name="default-fp-legs" parent="BodyRig" unique_id=993595225 instance=ExtResource("17_rl0pa")]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="HUD" type="Control" parent="." unique_id=1872478581]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[connection signal="look_changed" from="Motor" to="ViewRig/PlayerView" method="_on_look_changed"]

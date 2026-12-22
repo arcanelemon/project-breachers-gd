@@ -1,0 +1,57 @@
+{
+	"categories": [
+		{
+			"uuid": "c2b5729d-468c-431a-aae5-05d2de0aa145",
+			"title": "Task",
+			"color": "569eff"
+		}
+	],
+	"stages": [
+		{
+			"uuid": "824bce41-f49a-48d5-b051-1035104f52e5",
+			"title": "Todo",
+			"tasks": [
+				"e90bc4ce-d0b7-4e2c-ab67-67f9d78ab979"
+			]
+		},
+		{
+			"uuid": "7d073292-524a-4796-a625-08296522f222",
+			"title": "Doing",
+			"tasks": []
+		},
+		{
+			"uuid": "9b7e9282-198f-4726-a109-c38f792988d5",
+			"title": "Done",
+			"tasks": []
+		}
+	],
+	"tasks": [
+		{
+			"uuid": "a8175508-f2ca-4644-b3fc-c3d90cd4e1c2",
+			"title": "New task",
+			"description": "",
+			"category": "c2b5729d-468c-431a-aae5-05d2de0aa145",
+			"steps": []
+		},
+		{
+			"uuid": "e90bc4ce-d0b7-4e2c-ab67-67f9d78ab979",
+			"title": "New task",
+			"description": "Movement\n- Stream line input\n- Stream line motor\n- fix wall bug\n- implement climbing\n- implement crouch transition\n- implement stand transition\n- add hoster state (sprint bonus)\n- implement holster transition\n- import fp camera from rig\n- shrink fov when crouched\n- add walk, run anim to leg rig\n- add idle arm anim to view rig",
+			"category": "c2b5729d-468c-431a-aae5-05d2de0aa145",
+			"steps": []
+		}
+	],
+	"layout": {
+		"columns": [
+			[
+				"824bce41-f49a-48d5-b051-1035104f52e5"
+			],
+			[
+				"7d073292-524a-4796-a625-08296522f222"
+			],
+			[
+				"9b7e9282-198f-4726-a109-c38f792988d5"
+			]
+		]
+	}
+}

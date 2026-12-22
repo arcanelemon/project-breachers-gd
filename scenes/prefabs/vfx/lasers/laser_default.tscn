@@ -1,0 +1,79 @@
+[gd_scene format=4 uid="uid://b6hpbybg57vbw"]
+
+[ext_resource type="Script" uid="uid://cy5dgbim8n8pw" path="res://src/scripts/components/transform/raycast_projector_3d.gd" id="1_1lpr0"]
+[ext_resource type="Script" uid="uid://cxqfkuhjal6i8" path="res://src/scripts/components/render/trail_renderer_3d.gd" id="2_pcurf"]
+[ext_resource type="Texture2D" uid="uid://cl28h58anhift" path="res://assets/textures/line.png" id="3_ifbvu"]
+[ext_resource type="Texture2D" uid="uid://b1h7654oielbm" path="res://assets/textures/laser_albedo.png" id="4_2jbpd"]
+[ext_resource type="Texture2D" uid="uid://cajnnha5a7gc2" path="res://assets/textures/laser_emission.png" id="5_g3mum"]
+[ext_resource type="Script" uid="uid://6gswv7rjvu5r" path="res://src/scripts/components/render/line_renderer_3d.gd" id="6_fpaew"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_1lpr0"]
+
+[sub_resource type="Curve" id="Curve_xomq2"]
+_data = [Vector2(0, 0.06), 0.0, 0.0, 0, 0, Vector2(1, 0.01), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fa2a6"]
+transparency = 1
+shading_mode = 0
+vertex_color_use_as_albedo = true
+albedo_color = Color(4.62055e-06, 0.977573, 0.459037, 1)
+albedo_texture = ExtResource("3_ifbvu")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_pcurf"]
+_surfaces = [{
+"aabb": AABB(-0.01, 0, 0, 0.02, 1e-05, 1),
+"attribute_data": PackedByteArray("/////wAAAAAAAAAA/////wAAAAAAAIA/////AAAAgD8AAIA//////wAAAAAAAAAA////AAAAgD8AAIA/////AAAAgD8AAAAA"),
+"format": 34359738393,
+"material": SubResource("StandardMaterial3D_fa2a6"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("CtcjvAAAAAAAAAAACtcjPAAAAAAAAAAACtcjPAAAAAAAAIA/CtcjvAAAAAAAAAAACtcjPAAAAAAAAIA/CtcjvAAAAAAAAIA/")
+}]
+
+[sub_resource type="Curve" id="Curve_wnx3q"]
+_data = [Vector2(0, 0.01), 0.0, 0.0, 0, 0, Vector2(1, 0.01), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_xomq2"]
+offsets = PackedFloat32Array(0, 0.148966, 0.241379)
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_qv48f"]
+gradient = SubResource("Gradient_xomq2")
+
+[node name="Laser" type="Node3D" unique_id=868590228]
+transform = Transform3D(-1, 0, 1.19209e-07, 0, 1, 0, -1.19209e-07, 0, -1, 0, 0, 0)
+
+[node name="RayCastProjector3D" type="RayCast3D" parent="." unique_id=337208153]
+target_position = Vector3(0, 0, 50)
+script = ExtResource("1_1lpr0")
+
+[node name="TrailRenderer3D" type="MeshInstance3D" parent="RayCastProjector3D" unique_id=157514028]
+mesh = SubResource("ArrayMesh_1lpr0")
+skeleton = NodePath("../../../../../../../..")
+script = ExtResource("2_pcurf")
+lifetime = 1.0
+width = SubResource("Curve_xomq2")
+material = SubResource("StandardMaterial3D_fa2a6")
+draw_debug = true
+metadata/_custom_type_script = "uid://cxqfkuhjal6i8"
+
+[node name="Decal" type="Decal" parent="RayCastProjector3D" unique_id=945998943]
+size = Vector3(0.05, 0.05, 0.05)
+texture_albedo = ExtResource("4_2jbpd")
+texture_emission = ExtResource("5_g3mum")
+modulate = Color(0, 0.976471, 0.458824, 1)
+
+[node name="Marker3D" type="Marker3D" parent="RayCastProjector3D" unique_id=826150008]
+
+[node name="LineRenderer3D" type="MeshInstance3D" parent="." unique_id=993385520]
+mesh = SubResource("ArrayMesh_pcurf")
+skeleton = NodePath("../../../../../..")
+script = ExtResource("6_fpaew")
+points = Array[Vector3]([Vector3(0, 0, 0), Vector3(0, 0, 1)])
+width = SubResource("Curve_wnx3q")
+color = SubResource("GradientTexture2D_qv48f")
+material = SubResource("StandardMaterial3D_fa2a6")
+metadata/_custom_type_script = "uid://6gswv7rjvu5r"
