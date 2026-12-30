@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://c8k4m813d6xl0"]
+
+[ext_resource type="Script" uid="uid://cbdkte04prg67" path="res://src/scripts/data/equipment/weapon_data.gd" id="1_dbkpt"]
+
+[resource]
+script = ExtResource("1_dbkpt")
+fire_modes = null
+projectile_type = null
+metadata/_custom_type_script = "uid://cbdkte04prg67"

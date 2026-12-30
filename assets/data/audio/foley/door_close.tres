@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AudioData" format=3 uid="uid://fcb2c6f2in1x"]
+
+[ext_resource type="AudioStream" uid="uid://6cygh8w4yfo5" path="res://assets/audio/sfx/foley/doors/343127__inspectorj__door-squeak-normal-c.wav" id="1_2xeku"]
+[ext_resource type="Script" uid="uid://bro8nuamtsyyk" path="res://src/scripts/data/audio/audio_data.gd" id="2_3ickm"]
+
+[resource]
+script = ExtResource("2_3ickm")
+audio_type = 1
+audio_stream = ExtResource("1_2xeku")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"

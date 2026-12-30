@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="AudioData" format=3 uid="uid://dnlx7e46fiskb"]
+
+[ext_resource type="AudioStream" uid="uid://b6iia60mblyia" path="res://assets/audio/sfx/foley/doors/262538__talitha5__locked-door-being-forced-open.wav" id="1_nxxlg"]
+[ext_resource type="Script" uid="uid://bro8nuamtsyyk" path="res://src/scripts/data/audio/audio_data.gd" id="2_r3lu0"]
+
+[resource]
+script = ExtResource("2_r3lu0")
+audio_stream = ExtResource("1_nxxlg")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"

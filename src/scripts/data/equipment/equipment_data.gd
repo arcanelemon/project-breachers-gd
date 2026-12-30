@@ -1,4 +1,4 @@
-class_name EquipmentBlueprint # TODO: rename -> EquipmentData
+class_name EquipmentData
 extends Resource
 
 @export var identity: EquipmentIdentity

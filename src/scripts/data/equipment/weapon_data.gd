@@ -1,5 +1,5 @@
-class_name WeaponBlueprint # TODO: rename -> WeaponData
-extends EquipmentBlueprint
+class_name WeaponData
+extends EquipmentData
 
 @export var damage: int
 @export var damage_falloff: Curve

@@ -1,5 +1,5 @@
-class_name MeleeBlueprint
-extends EquipmentBlueprint
+class_name MeleeData
+extends EquipmentData
 
 @export_group("Actions")
 @export var attack_profile: MeleeAttackProfile

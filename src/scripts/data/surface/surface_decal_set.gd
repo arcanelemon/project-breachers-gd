@@ -1,9 +1,15 @@
 class_name SurfaceDecalSet
-extends SurfaceSet
+extends Resource
+
+@export var surface_set: Dictionary[Types.SurfaceType, DecalDataSet]
 
 func from_surface(surface_type: Types.SurfaceType) -> DecalData:
-	return super.from_surface(surface_type) as DecalData
+	if surface_type not in surface_set:
+		push_warning("No items for surface type %s" % [surface_type])
+		return null
+	
+	return surface_set[surface_type].random()
 
-func build(surface_type: Types.SurfaceType) -> DecalEffect:
+func build(surface_type: Types.SurfaceType) -> Decal3D:
 	var data: DecalData = from_surface(surface_type)
-	return DecalEffect.new(data)
+	return Decal3D.new(data)

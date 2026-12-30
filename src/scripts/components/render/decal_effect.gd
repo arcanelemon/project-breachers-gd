@@ -1,5 +1,5 @@
 @tool
-class_name DecalEffect
+class_name Decal3D
 extends Node3D
 
 @export var data: DecalData:

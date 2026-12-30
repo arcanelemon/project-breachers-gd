@@ -7,13 +7,14 @@
 [ext_resource type="Script" uid="uid://bqm7kdbc215oj" path="res://src/scripts/components/audio/audio_sampler.gd" id="3_j1j88"]
 [ext_resource type="Script" uid="uid://bglsmgyu6nu7r" path="res://src/scripts/components/interaction/interactable.gd" id="3_mjkft"]
 [ext_resource type="Script" uid="uid://b723kodgqh7nr" path="res://src/scripts/data/context/interact_context.gd" id="4_3xee0"]
-[ext_resource type="AudioStream" uid="uid://6cygh8w4yfo5" path="res://assets/audio/sfx/foley/doors/343127__inspectorj__door-squeak-normal-c.wav" id="4_cyuel"]
 [ext_resource type="Script" uid="uid://bro8nuamtsyyk" path="res://src/scripts/data/audio/audio_data.gd" id="4_re7k3"]
 [ext_resource type="Texture2D" uid="uid://4b8amum3oeq1" path="res://assets/textures/grid/Orange/texture_03.png" id="5_dmdp3"]
 [ext_resource type="Script" uid="uid://dr7l1iic24pko" path="res://src/scripts/data/context/interaction.gd" id="5_ncra2"]
 [ext_resource type="Texture2D" uid="uid://bgam8a0vfygnm" path="res://assets/icons/icon.svg" id="5_unuha"]
-[ext_resource type="AudioStream" uid="uid://36jlydmtq2bs" path="res://assets/audio/sfx/foley/doors/213992__fenrirfangs__door-bolt-1.wav" id="6_eoo3r"]
-[ext_resource type="AudioStream" uid="uid://b6iia60mblyia" path="res://assets/audio/sfx/foley/doors/262538__talitha5__locked-door-being-forced-open.wav" id="7_eoo3r"]
+[ext_resource type="Resource" uid="uid://fcb2c6f2in1x" path="res://assets/data/audio/foley/door_close.tres" id="5_wkmke"]
+[ext_resource type="Resource" uid="uid://dnlx7e46fiskb" path="res://assets/data/audio/foley/door_latch_break.tres" id="6_aqytd"]
+[ext_resource type="Resource" uid="uid://caeo40f5mgrfv" path="res://assets/data/audio/foley/door_latch.tres" id="7_up3tj"]
+[ext_resource type="Resource" uid="uid://whl2ckwkq0ab" path="res://assets/data/audio/foley/door_open.tres" id="8_wqhua"]
 [ext_resource type="Shader" uid="uid://b3700robnomh0" path="res://src/shaders/toon_glass.gdshader" id="14_8vs2n"]
 [ext_resource type="Texture2D" uid="uid://b7r87fudfovul" path="res://assets/textures/crosses.png" id="15_aisqc"]
 [ext_resource type="Script" uid="uid://b4038a53fnhy3" path="res://src/scripts/components/render/decal_effect.gd" id="15_ycr6v"]
@@ -535,29 +536,6 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_jbljg")
 
-[sub_resource type="Resource" id="Resource_cyuel"]
-script = ExtResource("4_re7k3")
-audio_type = 1
-audio_stream = ExtResource("4_cyuel")
-metadata/_custom_type_script = "uid://bro8nuamtsyyk"
-
-[sub_resource type="Resource" id="Resource_udbm0"]
-script = ExtResource("4_re7k3")
-audio_stream = ExtResource("7_eoo3r")
-metadata/_custom_type_script = "uid://bro8nuamtsyyk"
-
-[sub_resource type="Resource" id="Resource_eoo3r"]
-script = ExtResource("4_re7k3")
-audio_type = 1
-audio_stream = ExtResource("6_eoo3r")
-metadata/_custom_type_script = "uid://bro8nuamtsyyk"
-
-[sub_resource type="Resource" id="Resource_pdomt"]
-script = ExtResource("4_re7k3")
-audio_type = 1
-audio_stream = ExtResource("4_cyuel")
-metadata/_custom_type_script = "uid://bro8nuamtsyyk"
-
 [sub_resource type="ArrayMesh" id="ArrayMesh_54rvy"]
 _surfaces = [{
 "aabb": AABB(-0.981735, -0.997828, -1, 1.96347, 1.99566, 2),
@@ -927,10 +905,10 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00113297, 1, -0.503003)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00113297, -1, 0.503003)
 script = ExtResource("3_j1j88")
 audio_map = Dictionary[String, ExtResource("4_re7k3")]({
-"door_closed": SubResource("Resource_cyuel"),
-"door_latch_break": SubResource("Resource_udbm0"),
-"door_latched": SubResource("Resource_eoo3r"),
-"door_opened": SubResource("Resource_pdomt")
+"door_closed": ExtResource("5_wkmke"),
+"door_latch_break": ExtResource("6_aqytd"),
+"door_latched": ExtResource("7_up3tj"),
+"door_opened": ExtResource("8_wqhua")
 })
 metadata/_custom_type_script = "uid://bqm7kdbc215oj"
 
@@ -1234,10 +1212,10 @@ shape = SubResource("BoxShape3D_j1j88")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.947215, 0.5)
 script = ExtResource("3_j1j88")
 audio_map = Dictionary[String, ExtResource("4_re7k3")]({
-"door_closed": SubResource("Resource_cyuel"),
-"door_latch_break": SubResource("Resource_udbm0"),
-"door_latched": SubResource("Resource_eoo3r"),
-"door_opened": SubResource("Resource_pdomt")
+"door_closed": ExtResource("5_wkmke"),
+"door_latch_break": ExtResource("6_aqytd"),
+"door_latched": ExtResource("7_up3tj"),
+"door_opened": ExtResource("8_wqhua")
 })
 metadata/_custom_type_script = "uid://bqm7kdbc215oj"
 

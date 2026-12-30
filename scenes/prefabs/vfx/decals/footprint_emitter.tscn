@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://djbo86c26gttk" path="res://src/scripts/components/emitters/surface_decal_emitter.gd" id="1_yu6yl"]
 [ext_resource type="Script" uid="uid://buc6kmw7p1a6e" path="res://src/scripts/data/surface/surface_decal_set.gd" id="2_2hytw"]
 [ext_resource type="Script" uid="uid://cr3ntf2p2lw23" path="res://src/scripts/components/emitters/surface_audio_emitter.gd" id="2_kkmf2"]
+[ext_resource type="Script" uid="uid://x4nvyrhgxm8l" path="res://src/scripts/data/decal/decal_data_set.gd" id="3_2ms6o"]
 
 [sub_resource type="Resource" id="Resource_2ms6o"]
 script = ExtResource("2_2hytw")

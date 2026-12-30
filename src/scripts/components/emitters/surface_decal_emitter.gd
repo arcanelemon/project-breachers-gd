@@ -5,7 +5,7 @@ extends Node3D
 
 # todo: this class really doesn't have anything to do with footprints, consider renaming.
 @export var is_emitting: bool
-@export var decal_set: SurfaceDecalEffectSet
+@export var decal_set: SurfaceDecalSet
 @export var foot_probe: RayCast3D
 
 var _footprints: Dictionary[int, Decal] = {}

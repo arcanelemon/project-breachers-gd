@@ -7,7 +7,7 @@ extends Node3D
 @export_range(1, 100) var polyphony: int = 1
 
 @export_group("SFX")
-@export var audio_map: Dictionary[String, Sound] = {}
+@export var audio_map: Dictionary[String, AudioData] = {}
 
 var _player_idx: int
 var _players: Array[AudioStreamPlayer3D] = []
@@ -25,10 +25,10 @@ func play(key: String):
 	var player: AudioStreamPlayer3D = _players[_player_idx]
 	player.stop()
 	
-	var sound: Sound = audio_map[key]
-	player.stream = sound.audio_stream
-	player.pitch_scale = randf_range(sound.pitch_range.x, sound.pitch_range.y)
-	player.volume_db = randf_range(sound.volume_range.x, sound.volume_range.y)
+	var audio: AudioData = audio_map[key]
+	player.stream = audio.audio_stream
+	player.pitch_scale = randf_range(audio.pitch_range.x, audio.pitch_range.y)
+	player.volume_db = randf_range(audio.volume_range.x, audio.volume_range.y)
 	player.play()
 
 func play_random():
