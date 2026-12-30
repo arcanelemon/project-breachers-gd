@@ -4,6 +4,11 @@
 			"uuid": "c2b5729d-468c-431a-aae5-05d2de0aa145",
 			"title": "Task",
 			"color": "569eff"
+		},
+		{
+			"uuid": "9e58fd9e-6230-47b4-8f6f-675404020f49",
+			"title": "Task",
+			"color": "1af597"
 		}
 	],
 	"stages": [
@@ -11,7 +16,11 @@
 			"uuid": "824bce41-f49a-48d5-b051-1035104f52e5",
 			"title": "Todo",
 			"tasks": [
-				"e90bc4ce-d0b7-4e2c-ab67-67f9d78ab979"
+				"e90bc4ce-d0b7-4e2c-ab67-67f9d78ab979",
+				"353e2f08-c848-4b89-a0a9-bf6c79492cbb",
+				"4c831d27-3c68-46b1-8ec5-9dbff8f5d340",
+				"7361ebb9-b8f6-4a93-8f18-c0416c5822cf",
+				"a2f5604c-fd4d-4765-9112-be77865e1ab8"
 			]
 		},
 		{
@@ -39,6 +48,78 @@
 			"description": "Movement\n- Stream line input\n- Stream line motor\n- fix wall bug\n- implement climbing\n- implement crouch transition\n- implement stand transition\n- add hoster state (sprint bonus)\n- implement holster transition\n- import fp camera from rig\n- shrink fov when crouched\n- add walk, run anim to leg rig\n- add idle arm anim to view rig",
 			"category": "c2b5729d-468c-431a-aae5-05d2de0aa145",
 			"steps": []
+		},
+		{
+			"uuid": "353e2f08-c848-4b89-a0a9-bf6c79492cbb",
+			"title": "Melee",
+			"description": "",
+			"category": "c2b5729d-468c-431a-aae5-05d2de0aa145",
+			"steps": [
+				{
+					"details": "Light Attack",
+					"done": false
+				},
+				{
+					"details": "Heavy Attack (Hold & Consume Stamina)",
+					"done": false
+				}
+			]
+		},
+		{
+			"uuid": "4c831d27-3c68-46b1-8ec5-9dbff8f5d340",
+			"title": "Effects",
+			"description": "",
+			"category": "c2b5729d-468c-431a-aae5-05d2de0aa145",
+			"steps": [
+				{
+					"details": "Adrenaline",
+					"done": false
+				},
+				{
+					"details": "Suppression (Sway, Movement, Animation Penalites + Vignette)",
+					"done": false
+				},
+				{
+					"details": "Bleeding (Heavy & Light, Decrease to 1 HP)",
+					"done": false
+				},
+				{
+					"details": "Burning",
+					"done": false
+				}
+			]
+		},
+		{
+			"uuid": "7361ebb9-b8f6-4a93-8f18-c0416c5822cf",
+			"title": "Death",
+			"description": "",
+			"category": "c2b5729d-468c-431a-aae5-05d2de0aa145",
+			"steps": [
+				{
+					"details": "Ragdoll",
+					"done": false
+				},
+				{
+					"details": "Dismemberment (Unrevivable)",
+					"done": false
+				}
+			]
+		},
+		{
+			"uuid": "a2f5604c-fd4d-4765-9112-be77865e1ab8",
+			"title": "Devops",
+			"description": "",
+			"category": "9e58fd9e-6230-47b4-8f6f-675404020f49",
+			"steps": [
+				{
+					"details": "Versioning",
+					"done": false
+				},
+				{
+					"details": "Pull Addons",
+					"done": false
+				}
+			]
 		}
 	],
 	"layout": {

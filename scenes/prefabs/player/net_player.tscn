@@ -1,0 +1,184 @@
+[gd_scene format=3 uid="uid://nx2im4lswudq"]
+
+[ext_resource type="PackedScene" uid="uid://cwdw6j8vycclg" path="res://scenes/prefabs/ragdoll/player_ragdoll.tscn" id="1_su70o"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kuiqx"]
+albedo_color = Color(0.12848583, 0.1555452, 0.15556595, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lcsql"]
+albedo_color = Color(0.9999997, 0.13664684, 0.39393556, 1)
+
+[node name="Network Player" type="Node3D" unique_id=382403735]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="Graphics" type="Node3D" parent="." unique_id=1734323867]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 0, 0)
+
+[node name="ybot" parent="Graphics" unique_id=1955234519 instance=ExtResource("1_su70o")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 0, 0, 0)
+
+[node name="Spine Target" parent="Graphics/ybot/IK Markers" parent_id_path=PackedInt32Array(1955234519, 2047653994) index="1" unique_id=1849133253]
+transform = Transform3D(100, 0, 0, 0, 100, 0, 0, 0, 100, 1.1120631e-05, 166.40022, -0.55257684)
+
+[node name="Foot R BoneAttachment3D" parent="Graphics/ybot/IK Markers" parent_id_path=PackedInt32Array(1955234519, 2047653994) index="2" unique_id=1448578687]
+transform = Transform3D(-0.9965367, -0.018456016, 0.08108005, 0.049678598, 0.6497811, 0.75849617, -0.06668309, 0.75989723, -0.64661384, -11.109387, 58.1892, 74.87023)
+
+[node name="Foot L BoneAttachment3D" parent="Graphics/ybot/IK Markers" parent_id_path=PackedInt32Array(1955234519, 2047653994) index="3" unique_id=1223514180]
+transform = Transform3D(-0.98958135, 0.061486565, -0.13018651, -0.14396232, -0.41003743, 0.9006356, 0.0019956466, 0.90999377, 0.41461694, 16.305473, 10.749474, -0.0063745324)
+
+[node name="Skeleton3D" parent="Graphics/ybot/Armature" parent_id_path=PackedInt32Array(1955234519, 786435391) index="0" unique_id=58158379]
+bones/0/position = Vector3(0.052810997, -2.677695, -45.529224)
+bones/0/rotation = Quaternion(-0.8374376, -0.26426333, 0.18838587, 0.4397432)
+bones/1/rotation = Quaternion(0.43966737, 0.0058125807, 0.012218256, 0.8980587)
+bones/2/rotation = Quaternion(0.098076575, 0.013030027, -0.03629011, 0.9944317)
+bones/3/rotation = Quaternion(0.20933264, 0.0061964877, -0.03805656, 0.9770841)
+bones/4/rotation = Quaternion(-0.08528401, 0.06357912, 0.0128886225, 0.9942426)
+bones/5/rotation = Quaternion(-0.16211018, 0.16220412, 0.062643476, 0.9713321)
+bones/7/rotation = Quaternion(-0.29832694, -0.32821527, 0.66533077, -0.6005088)
+bones/8/rotation = Quaternion(0.4017668, -0.35582238, 0.5108277, 0.6715869)
+bones/9/rotation = Quaternion(6.0861487e-07, -2.4858957e-07, 0.44395834, 0.8960475)
+bones/10/rotation = Quaternion(-0.09197558, -0.85996556, -0.177788, 0.46945834)
+bones/31/rotation = Quaternion(0.18549293, -0.37673515, 0.73328006, 0.5347554)
+bones/32/rotation = Quaternion(0.48161852, -0.030286396, -0.58665276, 0.6503574)
+bones/33/rotation = Quaternion(1.5092198e-07, 1.0835596e-07, -0.7975037, 0.60331404)
+bones/34/rotation = Quaternion(-0.12300981, 0.27594694, 0.2707494, 0.9140113)
+bones/35/rotation = Quaternion(0.3842702, 0.12697658, -0.14807273, 0.902379)
+bones/36/rotation = Quaternion(-0.23169863, -0.049963813, 0.13184139, 0.96251607)
+bones/37/rotation = Quaternion(-0.39584264, -0.061009686, 0.2731015, 0.8746439)
+bones/39/rotation = Quaternion(0.09692609, 0.008714878, -0.05126861, 0.9939321)
+bones/40/rotation = Quaternion(0.5228783, 4.281904e-07, 0.042594705, 0.85134256)
+bones/41/rotation = Quaternion(0.36111462, 2.5927028e-07, 0.029417282, 0.9320573)
+bones/43/rotation = Quaternion(0.52895814, 0.014639178, 0.053116076, 0.8468575)
+bones/44/rotation = Quaternion(0.8162429, 6.4081047e-07, 0.066493206, 0.5738695)
+bones/47/rotation = Quaternion(0.56310534, 0.046240434, 0.010487089, 0.8250238)
+bones/48/rotation = Quaternion(0.7390581, 6.644286e-07, 0.06020567, 0.67094594)
+bones/49/rotation = Quaternion(0.3599986, 4.003773e-07, 0.029326454, 0.9324918)
+bones/51/rotation = Quaternion(0.61608356, 0.054181952, 0.012014098, 0.7857233)
+bones/52/rotation = Quaternion(0.5872456, 4.8343344e-07, 0.047838345, 0.8079939)
+bones/53/rotation = Quaternion(0.46611238, 2.1943187e-07, 0.03797061, 0.8839104)
+bones/55/rotation = Quaternion(0.099266395, 0.5618039, 0.7994088, -0.18833)
+bones/56/rotation = Quaternion(-0.87228084, 0.035683498, -0.069120616, 0.48277846)
+bones/57/rotation = Quaternion(0.64492446, 0.062129483, -0.009002563, 0.7616636)
+bones/58/rotation = Quaternion(0.21596323, -0.02789098, -0.014495397, 0.97589546)
+bones/60/rotation = Quaternion(0.16845101, 0.19815248, 0.962176, 0.08110069)
+bones/61/rotation = Quaternion(-0.94993, -0.0060685095, 0.041603964, 0.30962107)
+bones/62/rotation = Quaternion(0.8457482, 0.1653681, 0.15668035, 0.48250878)
+bones/63/rotation = Quaternion(0.47297263, 0.030343356, 0.010036259, 0.8804973)
+
+[node name="Alpha_Joints" parent="Graphics/ybot/Armature/Skeleton3D" index="0" unique_id=493990638]
+surface_material_override/0 = SubResource("StandardMaterial3D_kuiqx")
+
+[node name="Alpha_Surface" parent="Graphics/ybot/Armature/Skeleton3D" index="1" unique_id=1799959117]
+surface_material_override/0 = SubResource("StandardMaterial3D_lcsql")
+
+[node name="Physical Bone mixamorig_Hips" parent="Graphics/ybot/Armature/Skeleton3D" index="2" unique_id=635771106]
+transform = Transform3D(78.889465, -51.031796, -34.237564, 60.883606, 57.33894, 54.82184, -8.345111, -64.09371, 76.30437, 1.7569926, -5.390472, -49.26771)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.7637714e-05, 0.00029015588, 0.049232945)
+body_offset = Transform3D(99.99998, -0.0766449, -0.019264221, -0.009687424, 12.3009205, -99.24056, 0.078430176, 99.24054, 12.300905, 0.0057344437, 4.8823357, -0.6344013)
+
+[node name="Physical Bone mixamorig_Spine" parent="Graphics/ybot/Armature/Skeleton3D" index="3" unique_id=757520981]
+transform = Transform3D(79.64723, -53.803493, 27.59536, 59.537373, 77.75311, -20.24245, -10.565102, 32.552097, 93.96137, 1.8598701, -6.9550633, -58.62093)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.7305944e-05, -0.0002671659, 0.0581968)
+body_offset = Transform3D(100.000015, 0.0034217834, -0.023702621, -0.023713112, 0.027604103, -100, -0.0033988953, 100.00001, 0.027597427, 0.009110928, 5.819687, 0.025110245)
+
+[node name="Physical Bone mixamorig_Spine1" parent="Graphics/ybot/Armature/Skeleton3D" index="4" unique_id=1854101963]
+transform = Transform3D(83.10518, -45.818077, 31.531479, 55.38637, 73.35848, -39.381287, -5.0872684, 50.192024, 86.34165, -1.8770899, -3.1328278, -69.88295)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.4292283e-05, -0.0004953976, 0.066304706)
+body_offset = Transform3D(100, 0.0021629333, -0.0046043396, -0.0045986176, -0.04137993, -100.00001, -0.0021514893, 100, -0.04139328, 0.004735589, 6.630451, 0.05228424)
+
+[node name="Physical Bone mixamorig_Spine2" parent="Graphics/ybot/Armature/Skeleton3D" index="5" unique_id=1029652348]
+transform = Transform3D(-86.37526, 26.764763, 42.696182, -50.390503, -46.44351, -72.82719, 0.33757925, -84.41948, 53.60259, -7.0210805, 4.6564665, -79.12163)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3982655e-05, 0.0039595733, 0.06809027)
+body_offset = Transform3D(-99.99997, -0.01684761, 0.07551193, -0.076358795, 5.8395767, -99.82933, 0.012399673, -99.82937, -5.8395805, -0.003676653, 6.7742844, 0.7929001)
+
+[node name="Physical Bone mixamorig_Neck" parent="Graphics/ybot/Armature/Skeleton3D" index="6" unique_id=849721292]
+transform = Transform3D(-88.82348, 12.462138, 44.21636, -44.450077, -47.62071, -75.871346, 11.60095, -87.04576, 47.83779, -12.760066, 14.49643, -86.31684)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.1104933e-05, 0.0007835012, 0.052459717)
+body_offset = Transform3D(-99.99999, -0.013694763, 0.015125275, -0.018465042, 29.223345, -95.634705, 0.008682251, -95.63472, -29.223347, -0.0058932304, 4.994072, 1.6079788)
+
+[node name="Physical Bone mixamorig_Head" parent="Graphics/ybot/Armature/Skeleton3D" index="7" unique_id=780939953]
+transform = Transform3D(-89.13545, -6.593056, 44.84868, -23.093203, -78.53125, -57.441696, 39.007385, -61.5579, 68.47664, -19.525434, 24.12255, -95.64141)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00027799848, -0.00057072006, 0.09594014)
+body_offset = Transform3D(-99.999985, 0.012680054, -0.028197289, 0.030826569, 33.896732, -94.07984, -0.0023555756, -94.07983, -33.89672, -0.025087357, 9.045387, 3.1983624)
+
+[node name="Physical Bone mixamorig_LeftShoulder" parent="Graphics/ybot/Armature/Skeleton3D" index="8" unique_id=1836603944]
+transform = Transform3D(-14.602693, 39.164757, -90.84539, 25.153885, -87.34181, -41.697605, -95.676765, -28.940115, 2.9027984, 3.1839106, 11.929226, -80.64645)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00097339804, -0.0007786465, 0.06414211)
+body_offset = Transform3D(-0.023719788, 100, 0.028728485, 0.03660679, 0.028743744, -99.99998, -100.00001, -0.023714066, -0.036623, 0.07604504, 6.414195, 0.09967041)
+
+[node name="Physical Bone mixamorig_LeftArm" parent="Graphics/ybot/Armature/Skeleton3D" index="9" unique_id=1177905151]
+transform = Transform3D(78.43265, 58.23132, 21.38773, 42.44478, -25.230415, -86.959015, -45.241158, 77.28221, -44.50503, 1.8671732, 24.20642, -72.290115)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05515077, -0.00088783575, 0.13611367)
+body_offset = Transform3D(-0.097088814, 99.99995, 0.009044647, 0.022445679, 0.009061813, -100.000015, -99.99995, -0.097070694, -0.022449493, 0.09290695, 13.61014, 5.5180435)
+
+[node name="Physical Bone mixamorig_LeftForeArm" parent="Graphics/ybot/Armature/Skeleton3D" index="10" unique_id=973755368]
+transform = Transform3D(18.219013, -78.44904, 59.277454, 53.832737, -42.490143, -72.77792, 82.280655, 45.170086, 34.489975, -5.0733423, 48.460342, -73.29184)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00054418435, -0.002172573, 0.13681595)
+body_offset = Transform3D(100.00001, -0.044830322, -0.03504944, -0.035095215, -0.08951759, -99.99998, 0.044813156, 99.999954, -0.08952713, 0.059116364, 13.681377, 0.22953033)
+
+[node name="Physical Bone mixamorig_LeftHand" parent="Graphics/ybot/Armature/Skeleton3D" index="11" unique_id=87525856]
+transform = Transform3D(42.709633, -90.34574, 3.6790698, 31.958345, 11.276605, -94.082436, 84.58459, 41.358017, 33.689198, -16.218567, 61.89, -78.06944)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0011866705, -0.032102842, 0.03079472)
+body_offset = Transform3D(-58.461105, 58.036797, 56.69242, 0.051267624, 69.90373, -71.50853, -81.13138, -41.775597, -40.896248, 0.18669319, 4.4461327, 0.014549255)
+
+[node name="Physical Bone mixamorig_RightShoulder" parent="Graphics/ybot/Armature/Skeleton3D" index="12" unique_id=690753668]
+transform = Transform3D(-0.55789626, -77.166756, 63.60018, 26.407131, 61.229767, 74.522354, -96.44871, 17.210737, 20.035925, -17.286976, -1.6207145, -81.66159)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0012642537, 0.0002825792, 0.06400168)
+body_offset = Transform3D(-0.0021266937, 100, -0.029850006, 0.004676819, -0.02986145, -99.999985, -100.00003, -0.002128601, -0.0046596527, -0.026344776, 6.4001694, 0.12672424)
+
+[node name="Physical Bone mixamorig_RightArm" parent="Graphics/ybot/Armature/Skeleton3D" index="13" unique_id=46013346]
+transform = Transform3D(26.123013, 84.50506, 46.65281, 91.91028, -7.0062294, -38.773903, -29.497301, 53.007626, -79.49906, -27.735096, -1.1222367, -72.04673)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00016311916, -0.0017262154, 0.13765743)
+body_offset = Transform3D(100, 0.03642273, 0.014213562, 0.0141944885, 0.05921817, -99.99999, -0.03646803, 99.999985, 0.059198856, -0.018205643, 13.765842, 0.1644783)
+
+[node name="Physical Bone mixamorig_RightForeArm" parent="Graphics/ybot/Armature/Skeleton3D" index="14" unique_id=1572941519]
+transform = Transform3D(-84.490265, 37.783737, -37.865368, 7.0523777, -62.30096, -77.90287, -53.02509, -68.49073, 49.97359, -28.699755, 14.908664, -67.953255)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0038098022, 0.00024909872, 0.13766353)
+body_offset = Transform3D(0.055713654, 99.99998, 0.029411316, 0.031334877, 0.029407501, -100, -99.99998, 0.05573368, -0.031284332, -0.02917099, 13.766228, 0.38527298)
+
+[node name="Physical Bone mixamorig_RightHand" parent="Graphics/ybot/Armature/Skeleton3D" index="15" unique_id=704497576]
+transform = Transform3D(84.14861, -36.130245, -40.16986, 0.57246184, 74.942314, -66.20668, 54.024853, 55.48203, 63.269745, -22.56201, 27.32933, -76.67458)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0017906725, 0.0009114058, 0.025571248)
+body_offset = Transform3D(-58.621742, -58.031387, -56.5319, -0.013168037, 69.785995, -71.62344, 81.01538, -41.979458, -40.91739, 1.3935089, 1.7678738, 1.229641)
+
+[node name="Physical Bone mixamorig_LeftUpLeg" parent="Graphics/ybot/Armature/Skeleton3D" index="16" unique_id=401034996]
+transform = Transform3D(-97.3169, 2.6240282, 22.859047, -22.769283, -25.290691, -94.0316, 3.3137944, -96.71347, 25.209585, 0.78855765, 25.066303, -45.741203)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.00017221677, 0.0006293888, 0.20274672)
+body_offset = Transform3D(100, -0.016228676, -0.015781403, -0.015769958, -2.2888184e-05, -100, 0.016234398, 100.00001, -2.4795532e-05, 0.020431519, 20.27467, -0.06293106)
+
+[node name="Physical Bone mixamorig_LeftLeg" parent="Graphics/ybot/Armature/Skeleton3D" index="17" unique_id=553106815]
+transform = Transform3D(-92.96367, -35.59592, -9.5230055, -36.80463, 88.45025, 28.670094, -1.7822621, 30.157673, -95.32753, -0.58878976, 34.853474, -26.221865)
+joint_offset = Transform3D(-4.371123e-08, 0.9999946, -4.371127e-08, 0, -4.371115e-08, -0.9999973, -0.9999963, -4.371115e-08, 1.9106804e-15, 0.00028113183, 0.019426072, 0.26529709)
+body_offset = Transform3D(100.00001, 0.018501282, 0.016900063, 0.016879082, 0.047058105, -100.00002, -0.018501282, 99.99999, 0.047056198, -0.032956123, 26.528793, -1.9550858)
+
+[node name="Physical Bone mixamorig_LeftFoot" parent="Graphics/ybot/Armature/Skeleton3D" index="18" unique_id=1563295355]
+transform = Transform3D(-87.80286, -22.765192, 42.099964, -47.841553, 39.24926, -78.553696, 1.3589736, -89.113655, -45.35318, -3.1245997, 38.188942, -7.218847)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0002771871, 0.0004807937, 0.07776247)
+body_offset = Transform3D(100, 0.027450562, -0.044281006, -0.044254303, -0.05083084, -100, -0.027462006, 100.00004, -0.050807953, 0.03114891, 7.7762585, -0.044136047)
+
+[node name="Physical Bone mixamorig_LeftToeBase" parent="Graphics/ybot/Armature/Skeleton3D" index="19" unique_id=1131654355]
+transform = Transform3D(-87.0484, 2.4218543, 49.16007, -48.987236, 5.432563, -87.009995, -4.777906, -99.82296, -3.542559, -8.903905, 48.832867, -3.4730773)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00011795122, 2.5345748e-06, 0.05016096)
+body_offset = Transform3D(100.000015, -0.0060191154, -0.012245178, -0.012237549, 0.0023040771, -100.000015, 0.00602746, 100.00003, 0.002281189, -0.011180878, 5.016098, -0.00036859512)
+
+[node name="Physical Bone mixamorig_RightUpLeg" parent="Graphics/ybot/Armature/Skeleton3D" index="20" unique_id=1558586483]
+transform = Transform3D(-83.21815, -9.421607, 54.64408, -48.555206, 59.973488, -63.604836, -26.779356, -79.463295, -54.483498, -20.014263, 7.791691, -28.076366)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00040915297, 0.00040508222, 0.20293708)
+body_offset = Transform3D(100, -0.016448975, -0.05630684, -0.05630684, -0.033958435, -99.99997, 0.016439438, 99.99999, -0.03396225, -0.029481888, 20.29374, -0.03362274)
+
+[node name="Physical Bone mixamorig_RightLeg" parent="Graphics/ybot/Armature/Skeleton3D" index="21" unique_id=505038283]
+transform = Transform3D(-84.220795, -17.585104, -50.966896, -50.595684, -6.879721, 85.981094, -18.626244, 98.20099, -3.103147, -20.37939, 2.6124861, -16.35598)
+joint_offset = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, 0.00020779256, -0.0002614793, 0.21063478)
+body_offset = Transform3D(99.99996, 0.0032277107, 0.10971451, 0.10972977, 0.0056610107, -99.99992, -0.0032420158, 100.00001, 0.0056405067, -0.043888092, 21.06344, 0.024960518)
+
+[node name="Physical Bone mixamorig_RightFoot" parent="Graphics/ybot/Armature/Skeleton3D" index="22" unique_id=1123207803]
+transform = Transform3D(-55.605316, -66.05293, 50.448593, -82.96737, 47.724583, -28.96173, -4.9463043, -57.96012, -81.33977, -13.683658, -13.182128, -9.331289)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.000359741, -0.00019693244, 0.07889598)
+body_offset = Transform3D(99.99983, -0.10296631, 0.14917755, 0.1491375, -0.050880432, -99.99985, 0.10307312, 99.99992, -0.050696373, -0.047763824, 7.8895226, 0.023655891)
+
+[node name="Physical Bone mixamorig_RightToeBase" parent="Graphics/ybot/Armature/Skeleton3D" index="23" unique_id=1845138074]
+transform = Transform3D(-54.773872, 2.107563, 83.638405, -83.6544, -2.9667826, -54.709595, 1.3283302, -99.93376, 3.388091, -21.748735, -8.217723, -3.127944)
+joint_offset = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00064823043, -0.00011890949, 0.049438793)
+body_offset = Transform3D(100.00001, 0.0070843697, -0.012905121, -0.012889862, 0.0036126375, -99.99996, -0.0070855618, 99.99999, 0.003595233, -0.06418419, 4.943886, 0.011717796)
+
+[editable path="Graphics/ybot"]

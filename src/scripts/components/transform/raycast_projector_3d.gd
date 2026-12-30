@@ -1,28 +1,22 @@
 class_name RayCastProjector3D
 extends RayCast3D
 
-@export var update_mode: Types.UpdateMode
+@export_enum("Process", "Physics Process") var update_mode: int
 
 func _process(delta: float) -> void:
-	if update_mode != Types.UpdateMode.PROCESS:
+	if update_mode != 1:
 		return
 	
 	force_raycast_update()
 	_apply_transform()
 
 func _physics_process(delta: float) -> void:
-	if update_mode != Types.UpdateMode.PHYSICS_PROCESS:
+	if update_mode != 0:
 		return
 	
 	_apply_transform()
 
 func _apply_transform() -> void:
-	var view_point: Vector3 = Vector3.ZERO
-	var viewport: Viewport = get_viewport()
-	if viewport != null:
-		var camera: Camera3D = viewport.get_camera_3d()
-		view_point = camera.global_position
-	
 	for each in get_children():
 		var child: Node3D = each as Node3D
 		if is_colliding() and child != null:

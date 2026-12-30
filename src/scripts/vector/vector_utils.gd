@@ -7,6 +7,5 @@ static func normal(T: Vector3, B: Vector3) -> Vector3:
 	var b: Vector3 = B.normalized()
 	return b.cross(t).normalized()
 
-static func orthagonal(from: Vector3, to: Vector3, T: Vector3) -> Vector3:
-	var view_binormal: Vector3 = (to - from).normalized()
-	return view_binormal.cross(T).normalized()
+static func orthagonal(a: Vector3, b: Vector3) -> Vector3:
+	return a.cross(b).normalized()

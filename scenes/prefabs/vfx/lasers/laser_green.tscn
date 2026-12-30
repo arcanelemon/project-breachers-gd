@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cajnnha5a7gc2" path="res://assets/textures/laser_emission.png" id="5_g3mum"]
 [ext_resource type="Script" uid="uid://6gswv7rjvu5r" path="res://src/scripts/components/render/line_renderer_3d.gd" id="6_fpaew"]
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_1lpr0"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_swbyk"]
 
 [sub_resource type="Curve" id="Curve_xomq2"]
 _data = [Vector2(0, 0.06), 0.0, 0.0, 0, 0, Vector2(1, 0.01), 0.0, 0.0, 0, 0]
@@ -20,7 +20,7 @@ vertex_color_use_as_albedo = true
 albedo_color = Color(4.62055e-06, 0.977573, 0.459037, 1)
 albedo_texture = ExtResource("3_ifbvu")
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_pcurf"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_etfsx"]
 _surfaces = [{
 "aabb": AABB(-0.01, 0, 0, 0.02, 1e-05, 1),
 "attribute_data": PackedByteArray("/////wAAAAAAAAAA/////wAAAAAAAIA/////AAAAgD8AAIA//////wAAAAAAAAAA////AAAAgD8AAIA/////AAAAgD8AAAAA"),
@@ -51,7 +51,7 @@ target_position = Vector3(0, 0, 50)
 script = ExtResource("1_1lpr0")
 
 [node name="TrailRenderer3D" type="MeshInstance3D" parent="RayCastProjector3D" unique_id=157514028]
-mesh = SubResource("ArrayMesh_1lpr0")
+mesh = SubResource("ArrayMesh_swbyk")
 skeleton = NodePath("../../../../../../../..")
 script = ExtResource("2_pcurf")
 lifetime = 1.0
@@ -69,7 +69,7 @@ modulate = Color(0, 0.976471, 0.458824, 1)
 [node name="Marker3D" type="Marker3D" parent="RayCastProjector3D" unique_id=826150008]
 
 [node name="LineRenderer3D" type="MeshInstance3D" parent="." unique_id=993385520]
-mesh = SubResource("ArrayMesh_pcurf")
+mesh = SubResource("ArrayMesh_etfsx")
 skeleton = NodePath("../../../../../..")
 script = ExtResource("6_fpaew")
 points = Array[Vector3]([Vector3(0, 0, 0), Vector3(0, 0, 1)])

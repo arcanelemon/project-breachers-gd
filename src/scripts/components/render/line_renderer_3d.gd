@@ -57,6 +57,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if not visible:
 		return
+	_draw_mesh()
 	_draw_debug(delta)
 
 func _calc_length() -> void:
@@ -86,8 +87,10 @@ func _draw_mesh() -> void:
 		var from: Vector3 = points[i]
 		var to: Vector3 = points[i + 1]
 		var midpoint: Vector3 = (to + from) / 2
-		var T: Vector3 = to - from
-		var N: Vector3 = VectorUtils.orthagonal(T, midpoint, view_point)
+		var T: Vector3 = (to - from).normalized()
+		var V: Vector3 = (view_point - midpoint).normalized()
+		var N: Vector3 = VectorUtils.orthagonal(V, T)
+		
 		
 		var l_tot: float = max(_length, 1e-6)
 		var l_step: float = T.length()
