@@ -1,5 +1,5 @@
 @tool
-class_name DecalEffectBlueprint
+class_name DecalData
 extends Resource
 
 # todo: consider saving lifetime/color settings into its own resource for reusability

@@ -20,7 +20,8 @@
 				"353e2f08-c848-4b89-a0a9-bf6c79492cbb",
 				"4c831d27-3c68-46b1-8ec5-9dbff8f5d340",
 				"7361ebb9-b8f6-4a93-8f18-c0416c5822cf",
-				"a2f5604c-fd4d-4765-9112-be77865e1ab8"
+				"a2f5604c-fd4d-4765-9112-be77865e1ab8",
+				"4df0a174-e8e7-4450-af49-0fd00a4592c9"
 			]
 		},
 		{
@@ -117,6 +118,18 @@
 				},
 				{
 					"details": "Pull Addons",
+					"done": false
+				}
+			]
+		},
+		{
+			"uuid": "4df0a174-e8e7-4450-af49-0fd00a4592c9",
+			"title": "LOD",
+			"description": "",
+			"category": "c2b5729d-468c-431a-aae5-05d2de0aa145",
+			"steps": [
+				{
+					"details": "See Tainted Grail (https://www.youtube.com/watch?v=4-xguLxmUUM)",
 					"done": false
 				}
 			]

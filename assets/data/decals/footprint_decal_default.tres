@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="DecalData" format=3 uid="uid://ddm55kpa3nc6e"]
+
+[ext_resource type="Script" uid="uid://d4hutgvtceabm" path="res://src/scripts/data/decal/decal_render_profile.gd" id="1_mxgkt"]
+[ext_resource type="Texture2D" uid="uid://l5n6fet12bi7" path="res://assets/textures/footprints/left_foot_012.png" id="2_ou0o5"]
+[ext_resource type="Script" uid="uid://bryo5e0fskba7" path="res://src/scripts/data/decal/decal_data.gd" id="3_l1k7y"]
+
+[sub_resource type="Gradient" id="Gradient_tdvgi"]
+offsets = PackedFloat32Array(0.986711, 1)
+colors = PackedColorArray(1, 1, 1, 0.784314, 1, 1, 1, 0)
+
+[sub_resource type="Resource" id="Resource_8vs2n"]
+script = ExtResource("1_mxgkt")
+depth = 0.1
+texture = ExtResource("2_ou0o5")
+metadata/_custom_type_script = "uid://d4hutgvtceabm"
+
+[resource]
+script = ExtResource("3_l1k7y")
+size = Vector2(0.25, 0.25)
+lifetime = 60.0
+color_over_life = true
+color_gradient = SubResource("Gradient_tdvgi")
+render_profile = SubResource("Resource_8vs2n")
+metadata/_custom_type_script = "uid://bryo5e0fskba7"

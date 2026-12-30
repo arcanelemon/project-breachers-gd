@@ -12,14 +12,14 @@
 [ext_resource type="Script" uid="uid://cahwgl65yq0nn" path="res://src/scripts/entity/player/player_air_state.gd" id="12_rqai5"]
 [ext_resource type="Script" uid="uid://mxycack8pdgg" path="res://src/scripts/components/transform/follower_transform_3d.gd" id="15_o487p"]
 [ext_resource type="Script" uid="uid://b7nrswnl12k8p" path="res://src/scripts/entity/player/player_view.gd" id="16_57y3j"]
+[ext_resource type="Resource" uid="uid://ddm55kpa3nc6e" path="res://assets/data/decals/footprint_decal_default.tres" id="16_p3scf"]
 [ext_resource type="PackedScene" uid="uid://bstnv2wf828gy" path="res://assets/models/character/default/default-fp-legs.glb" id="17_rl0pa"]
 [ext_resource type="Script" uid="uid://cwmvwhaqwufhy" path="res://src/scripts/entity/player/player_camera.gd" id="17_wffyi"]
-[ext_resource type="PackedScene" uid="uid://cq15w21o505c5" path="res://scenes/prefabs/vfx/decals/footprint_decal_emitter_(left).tscn" id="19_516py"]
 [ext_resource type="PackedScene" uid="uid://csj4f0lnideb2" path="res://assets/models/character/default/default-fp-arms.glb" id="21_rpl17"]
-[ext_resource type="Script" uid="uid://djbo86c26gttk" path="res://src/scripts/components/emitters/footprint_decal_emitter.gd" id="25_vncml"]
-[ext_resource type="Script" uid="uid://d4hutgvtceabm" path="res://src/scripts/data/blueprint/decal/decal_render_profile.gd" id="26_6o7ft"]
-[ext_resource type="Script" uid="uid://bryo5e0fskba7" path="res://src/scripts/data/blueprint/decal/decal_data.gd" id="28_atcjp"]
-[ext_resource type="Script" uid="uid://buc6kmw7p1a6e" path="res://src/scripts/data/surface/surface_decal_effect_set.gd" id="29_r4uf7"]
+[ext_resource type="Script" uid="uid://djbo86c26gttk" path="res://src/scripts/components/emitters/surface_decal_emitter.gd" id="25_vncml"]
+[ext_resource type="Script" uid="uid://d4hutgvtceabm" path="res://src/scripts/data/decal/decal_render_profile.gd" id="26_6o7ft"]
+[ext_resource type="Script" uid="uid://bryo5e0fskba7" path="res://src/scripts/data/decal/decal_data.gd" id="28_atcjp"]
+[ext_resource type="Script" uid="uid://buc6kmw7p1a6e" path="res://src/scripts/data/surface/surface_decal_set.gd" id="29_r4uf7"]
 [ext_resource type="Texture2D" uid="uid://cpqlhr4kyyuh0" path="res://assets/textures/footprints/right_foot_012.png" id="30_jtb87"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_2e0mj"]
@@ -94,7 +94,12 @@ metadata/_custom_type_script = "uid://c002xbo5mleif"
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wnx3q"]
 
-[sub_resource type="Gradient" id="Gradient_tdvgi"]
+[sub_resource type="Resource" id="Resource_ycr6v"]
+script = ExtResource("29_r4uf7")
+default = Array[Resource]([ExtResource("16_p3scf")])
+metadata/_custom_type_script = "uid://buc6kmw7p1a6e"
+
+[sub_resource type="Gradient" id="Gradient_br0to"]
 offsets = PackedFloat32Array(0.986711, 1)
 colors = PackedColorArray(1, 1, 1, 0.784314, 1, 1, 1, 0)
 
@@ -109,7 +114,7 @@ script = ExtResource("28_atcjp")
 size = Vector2(0.25, 0.25)
 lifetime = 60.0
 color_over_life = true
-color_gradient = SubResource("Gradient_tdvgi")
+color_gradient = SubResource("Gradient_br0to")
 render_profile = SubResource("Resource_ehrg5")
 metadata/_custom_type_script = "uid://bryo5e0fskba7"
 
@@ -217,8 +222,11 @@ target = NodePath("../Motor")
 shrink_constant = 100.0
 _scale = false
 
-[node name="FootprintDecalEmitter (Left)" parent="BodyRig" unique_id=1642071054 instance=ExtResource("19_516py")]
+[node name="FootprintDecalEmitter (Left)" type="Node3D" parent="BodyRig" unique_id=1642071054]
 transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.3734998e-08, 0, -0.000294)
+script = ExtResource("25_vncml")
+decal_set = SubResource("Resource_ycr6v")
+metadata/_custom_type_script = "uid://djbo86c26gttk"
 
 [node name="FootprintDecalEmitter (Right)" type="Node3D" parent="BodyRig" unique_id=189158880]
 transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 1.3734998e-08, 0, -0.000294)

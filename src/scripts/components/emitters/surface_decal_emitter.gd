@@ -10,7 +10,7 @@ extends Node3D
 
 var _footprints: Dictionary[int, Decal] = {}
 
-func spawn_footprint() -> void:
+func emit() -> void:
 	if foot_probe == null:
 		push_error("foot_probe is null")
 		return
@@ -31,14 +31,3 @@ func spawn_footprint() -> void:
 	parent.add_child(decal)
 	decal.global_position = foot_probe.get_collision_point()
 	decal.rotation_degrees = rotation_degrees
-
-# todo: remove once animation in place
-var _delta: float
-func _process(delta: float) -> void:
-	if not is_emitting or not visible: 
-		return
-	
-	_delta += delta
-	if _delta >= 0.3:
-		_delta = 0
-		spawn_footprint()

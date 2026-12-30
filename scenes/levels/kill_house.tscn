@@ -8,7 +8,7 @@
 [ext_resource type="Script" uid="uid://bglsmgyu6nu7r" path="res://src/scripts/components/interaction/interactable.gd" id="3_mjkft"]
 [ext_resource type="Script" uid="uid://b723kodgqh7nr" path="res://src/scripts/data/context/interact_context.gd" id="4_3xee0"]
 [ext_resource type="AudioStream" uid="uid://6cygh8w4yfo5" path="res://assets/audio/sfx/foley/doors/343127__inspectorj__door-squeak-normal-c.wav" id="4_cyuel"]
-[ext_resource type="Script" uid="uid://bro8nuamtsyyk" path="res://src/scripts/data/audio/sound.gd" id="4_re7k3"]
+[ext_resource type="Script" uid="uid://bro8nuamtsyyk" path="res://src/scripts/data/audio/audio_data.gd" id="4_re7k3"]
 [ext_resource type="Texture2D" uid="uid://4b8amum3oeq1" path="res://assets/textures/grid/Orange/texture_03.png" id="5_dmdp3"]
 [ext_resource type="Script" uid="uid://dr7l1iic24pko" path="res://src/scripts/data/context/interaction.gd" id="5_ncra2"]
 [ext_resource type="Texture2D" uid="uid://bgam8a0vfygnm" path="res://assets/icons/icon.svg" id="5_unuha"]
@@ -17,12 +17,7 @@
 [ext_resource type="Shader" uid="uid://b3700robnomh0" path="res://src/shaders/toon_glass.gdshader" id="14_8vs2n"]
 [ext_resource type="Texture2D" uid="uid://b7r87fudfovul" path="res://assets/textures/crosses.png" id="15_aisqc"]
 [ext_resource type="Script" uid="uid://b4038a53fnhy3" path="res://src/scripts/components/render/decal_effect.gd" id="15_ycr6v"]
-[ext_resource type="Script" uid="uid://ds536q24vmeat" path="res://src/scripts/data/blueprint/decal/quad_render_profile.gd" id="16_5f7ry"]
-[ext_resource type="Shader" uid="uid://073p5k888pfh" path="res://src/shaders/glass_shatter.gdshader" id="16_ehrg5"]
-[ext_resource type="Texture2D" uid="uid://cmkuxn8ltmw4x" path="res://assets/textures/54e050c50e0bdd7553fec8a62e2cf533.jpg" id="17_o8wug"]
-[ext_resource type="Texture2D" uid="uid://dijxhpdm50ie6" path="res://assets/textures/impacts/bullet_glass_0.png" id="17_s7jw5"]
-[ext_resource type="Script" uid="uid://bryo5e0fskba7" path="res://src/scripts/data/blueprint/decal/decal_data.gd" id="20_0dyju"]
-[ext_resource type="Texture2D" uid="uid://nf6grx5kxitm" path="res://assets/textures/impacts/impact_glass_0.png" id="21_0ecyw"]
+[ext_resource type="Script" uid="uid://bryo5e0fskba7" path="res://src/scripts/data/decal/decal_data.gd" id="17_n0nx7"]
 [ext_resource type="Texture2D" uid="uid://jj73phwegwp5" path="res://assets/models/weapon/breaching_club/breaching_club_albedo.png" id="23_78mpw"]
 [ext_resource type="Texture2D" uid="uid://68j8nfj7awkw" path="res://assets/models/weapon/breaching_club/breaching_club_emission.png" id="24_aisqc"]
 [ext_resource type="Texture2D" uid="uid://bc6o25byls0dp" path="res://assets/textures/posters/space_king_poster.png" id="26_r66hk"]
@@ -698,53 +693,17 @@ size = Vector3(0.02, 1.7, 5)
 material = SubResource("ShaderMaterial_yfmyv")
 size = Vector3(0.02, 1.7, 2)
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_auo0s"]
-render_priority = 0
-shader = ExtResource("16_ehrg5")
-shader_parameter/clip_mask = ExtResource("17_s7jw5")
-shader_parameter/clip_threshold = 0.5
-shader_parameter/refact_tint = Color(0, 0.980934, 0.760428, 1)
-shader_parameter/refract_tint_strength = 0.0
-shader_parameter/refract_normal = ExtResource("17_o8wug")
-shader_parameter/refract_uv_scale = Vector2(-0.025, -0.005)
-shader_parameter/refract_uv_offset = Vector2(1.5, 1)
-shader_parameter/refract_strength = 1.0
-shader_parameter/edge_color = Color(0.637627, 0.904386, 0.871533, 1)
-shader_parameter/edge_thickness = -0.02
+[sub_resource type="Resource" id="Resource_wkmke"]
+script = ExtResource("17_n0nx7")
 
-[sub_resource type="Resource" id="Resource_o8wug"]
-script = ExtResource("16_5f7ry")
-material = SubResource("ShaderMaterial_auo0s")
-metadata/_custom_type_script = "uid://ds536q24vmeat"
+[sub_resource type="Resource" id="Resource_aqytd"]
+script = ExtResource("17_n0nx7")
 
-[sub_resource type="Resource" id="Resource_s7jw5"]
-script = ExtResource("20_0dyju")
-size = Vector2(0.1, 0.1)
-render_profile = SubResource("Resource_o8wug")
+[sub_resource type="Resource" id="Resource_up3tj"]
+script = ExtResource("17_n0nx7")
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_78mpw"]
-render_priority = 0
-shader = ExtResource("16_ehrg5")
-shader_parameter/clip_mask = ExtResource("21_0ecyw")
-shader_parameter/clip_threshold = 0.5
-shader_parameter/refact_tint = Color(0, 0.980934, 0.760428, 1)
-shader_parameter/refract_tint_strength = 0.0
-shader_parameter/refract_normal = ExtResource("17_o8wug")
-shader_parameter/refract_uv_scale = Vector2(-0.025, -0.005)
-shader_parameter/refract_uv_offset = Vector2(1.5, 1)
-shader_parameter/refract_strength = 1.0
-shader_parameter/edge_color = Color(0.637627, 0.904386, 0.871533, 1)
-shader_parameter/edge_thickness = -0.02
-
-[sub_resource type="Resource" id="Resource_aisqc"]
-script = ExtResource("16_5f7ry")
-material = SubResource("ShaderMaterial_78mpw")
-metadata/_custom_type_script = "uid://ds536q24vmeat"
-
-[sub_resource type="Resource" id="Resource_r66hk"]
-script = ExtResource("20_0dyju")
-size = Vector2(0.5, 0.5)
-render_profile = SubResource("Resource_aisqc")
+[sub_resource type="Resource" id="Resource_wqhua"]
+script = ExtResource("17_n0nx7")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_g0low"]
 
@@ -817,7 +776,7 @@ size = Vector3(0.391541, 3.7525, 0.817505)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xomq2"]
 albedo_color = Color(0.0338533, 0.0338533, 0.0338533, 1)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_wqhua"]
+[sub_resource type="ArrayMesh" id="ArrayMesh_h5y86"]
 _surfaces = [{
 "aabb": AABB(-0.1, -5, -0.086602546, 0.2, 5, 0.17320509),
 "attribute_data": PackedByteArray("AAAAAAAAAACrqio+AACAPwAAAAAAAIA/AAAAAAAAAACrqio+AAAAAAAAgD8AAIA/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAq6oqPgAAAACrqqo+AACAP6uqKj4AAIA/q6oqPgAAAACrqqo+AAAAAAAAgD8AAIA/q6oqPgAAAACrqio+AAAAAKuqKj4AAAAAq6qqPgAAAAAAAAA/AACAP6uqqj4AAIA/q6qqPgAAAAAAAAA/AAAAAAAAgD8AAIA/q6qqPgAAAACrqqo+AAAAAKuqqj4AAAAAAAAAPwAAAACrqio/AACAPwAAAD8AAIA/AAAAPwAAAACrqio/AAAAAAAAgD8AAIA/AAAAPwAAAAAAAAA/AAAAAAAAAD8AAAAAq6oqPwAAAABVVVU/AACAP6uqKj8AAIA/q6oqPwAAAABVVVU/AAAAAAAAgD8AAIA/q6oqPwAAAACrqio/AAAAAKuqKj8AAAAAVVVVPwAAAAAAAIA/AACAP1VVVT8AAIA/VVVVPwAAAAAAAIA/AAAAAAAAgD8AAIA/VVVVPwAAAABVVVU/AAAAAFVVVT8AAAAAAAAAAAAAAACrqio+AACAPwAAAAAAAIA/AAAAAAAAAACrqio+AAAAAAAAgD8AAIA/q6oqPgAAAACrqqo+AACAP6uqKj4AAIA/q6oqPgAAAACrqqo+AAAAAAAAgD8AAIA/q6qqPgAAAAAAAAA/AACAP6uqqj4AAIA/q6qqPgAAAAAAAAA/AAAAAAAAgD8AAIA/AAAAPwAAAACrqio/AACAPwAAAD8AAIA/AAAAPwAAAACrqio/AAAAAAAAgD8AAIA/q6oqPwAAAABVVVU/AACAP6uqKj8AAIA/q6oqPwAAAABVVVU/AAAAAAAAgD8AAIA/VVVVPwAAAAAAAIA/AACAP1VVVT8AAIA/VVVVPwAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAAACrqio+AACAPwAAAAAAAIA/AAAAAAAAAACrqio+AAAAAAAAgD8AAIA/q6oqPgAAAACrqqo+AACAP6uqKj4AAIA/q6oqPgAAAACrqqo+AAAAAAAAgD8AAIA/q6qqPgAAAAAAAAA/AACAP6uqqj4AAIA/q6qqPgAAAAAAAAA/AAAAAAAAgD8AAIA/AAAAPwAAAACrqio/AACAPwAAAD8AAIA/AAAAPwAAAACrqio/AAAAAAAAgD8AAIA/q6oqPwAAAABVVVU/AACAP6uqKj8AAIA/q6oqPwAAAABVVVU/AAAAAAAAgD8AAIA/VVVVPwAAAAAAAIA/AACAP1VVVT8AAIA/VVVVPwAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAAACrqio+AACAPwAAAAAAAIA/AAAAAAAAAACrqio+AAAAAAAAgD8AAIA/q6oqPgAAAACrqqo+AACAP6uqKj4AAIA/q6oqPgAAAACrqqo+AAAAAAAAgD8AAIA/q6qqPgAAAAAAAAA/AACAP6uqqj4AAIA/q6qqPgAAAAAAAAA/AAAAAAAAgD8AAIA/AAAAPwAAAACrqio/AACAPwAAAD8AAIA/AAAAPwAAAACrqio/AAAAAAAAgD8AAIA/q6oqPwAAAABVVVU/AACAP6uqKj8AAIA/q6oqPwAAAABVVVU/AAAAAAAAgD8AAIA/VVVVPwAAAAAAAIA/AACAP1VVVT8AAIA/VVVVPwAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAAACrqio+AACAPwAAAAAAAIA/AAAAAAAAAACrqio+AAAAAAAAgD8AAIA/q6oqPgAAAACrqqo+AACAP6uqKj4AAIA/q6oqPgAAAACrqqo+AAAAAAAAgD8AAIA/q6qqPgAAAAAAAAA/AACAP6uqqj4AAIA/q6qqPgAAAAAAAAA/AAAAAAAAgD8AAIA/AAAAPwAAAACrqio/AACAPwAAAD8AAIA/AAAAPwAAAACrqio/AAAAAAAAgD8AAIA/q6oqPwAAAABVVVU/AACAP6uqKj8AAIA/q6oqPwAAAABVVVU/AAAAAAAAgD8AAIA/VVVVPwAAAAAAAIA/AACAP1VVVT8AAIA/VVVVPwAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAAACrqio+AACAPwAAAAAAAIA/AAAAAAAAAACrqio+AAAAAAAAgD8AAIA/q6oqPgAAAACrqqo+AACAP6uqKj4AAIA/q6oqPgAAAACrqqo+AAAAAAAAgD8AAIA/q6qqPgAAAAAAAAA/AACAP6uqqj4AAIA/q6qqPgAAAAAAAAA/AAAAAAAAgD8AAIA/AAAAPwAAAACrqio/AACAPwAAAD8AAIA/AAAAPwAAAACrqio/AAAAAAAAgD8AAIA/q6oqPwAAAABVVVU/AACAP6uqKj8AAIA/q6oqPwAAAABVVVU/AAAAAAAAgD8AAIA/VVVVPwAAAAAAAIA/AACAP1VVVT8AAIA/VVVVPwAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAAACrqio+AACAPwAAAAAAAIA/AAAAAAAAAACrqio+AAAAAAAAgD8AAIA/q6oqPgAAAACrqqo+AACAP6uqKj4AAIA/q6oqPgAAAACrqqo+AAAAAAAAgD8AAIA/q6qqPgAAAAAAAAA/AACAP6uqqj4AAIA/q6qqPgAAAAAAAAA/AAAAAAAAgD8AAIA/AAAAPwAAAACrqio/AACAPwAAAD8AAIA/AAAAPwAAAACrqio/AAAAAAAAgD8AAIA/q6oqPwAAAABVVVU/AACAP6uqKj8AAIA/q6oqPwAAAABVVVU/AAAAAAAAgD8AAIA/VVVVPwAAAAAAAIA/AACAP1VVVT8AAIA/VVVVPwAAAAAAAIA/AAAAAAAAgD8AAIA/AAAAAAAAAACrqio+AACAPwAAAAAAAIA/AAAAAAAAAACrqio+AAAAAAAAgD8AAIA/q6oqPgAAgD+rqio+AACAP6uqKj4AAIA/q6oqPgAAAACrqqo+AACAP6uqKj4AAIA/q6oqPgAAAACrqqo+AAAAAAAAgD8AAIA/q6qqPgAAgD+rqqo+AACAP6uqqj4AAIA/q6qqPgAAAAAAAAA/AACAP6uqqj4AAIA/q6qqPgAAAAAAAAA/AAAAAAAAgD8AAIA/AAAAPwAAgD8AAAA/AACAPwAAAD8AAIA/AAAAPwAAAACrqio/AACAPwAAAD8AAIA/AAAAPwAAAACrqio/AAAAAAAAgD8AAIA/q6oqPwAAgD+rqio/AACAP6uqKj8AAIA/q6oqPwAAAABVVVU/AACAP6uqKj8AAIA/q6oqPwAAAABVVVU/AAAAAAAAgD8AAIA/VVVVPwAAgD9VVVU/AACAP1VVVT8AAIA/VVVVPwAAAAAAAIA/AACAP1VVVT8AAIA/VVVVPwAAAAAAAIA/AAAAAAAAgD8AAIA/AACAPwAAgD8AAIA/AACAPwAAgD8AAIA/"),
@@ -1055,25 +1014,25 @@ mesh = SubResource("BoxMesh_wnx3q")
 [node name="DecalEffect" type="Node3D" parent="Geometry/Glass2" unique_id=151541607]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0, 0)
 script = ExtResource("15_ycr6v")
-blueprint = SubResource("Resource_s7jw5")
+data = SubResource("Resource_wkmke")
 metadata/_custom_type_script = "uid://b4038a53fnhy3"
 
 [node name="DecalEffect3" type="Node3D" parent="Geometry/Glass2" unique_id=996649363]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0.16, 0.29)
 script = ExtResource("15_ycr6v")
-blueprint = SubResource("Resource_s7jw5")
+data = SubResource("Resource_aqytd")
 metadata/_custom_type_script = "uid://b4038a53fnhy3"
 
 [node name="DecalEffect4" type="Node3D" parent="Geometry/Glass2" unique_id=823554550]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, -0.2, 0.35)
 script = ExtResource("15_ycr6v")
-blueprint = SubResource("Resource_s7jw5")
+data = SubResource("Resource_up3tj")
 metadata/_custom_type_script = "uid://b4038a53fnhy3"
 
 [node name="DecalEffect2" type="Node3D" parent="Geometry/Glass2" unique_id=1057045292]
 transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 0, 0.371, -0.355)
 script = ExtResource("15_ycr6v")
-blueprint = SubResource("Resource_r66hk")
+data = SubResource("Resource_wqhua")
 metadata/_custom_type_script = "uid://b4038a53fnhy3"
 
 [node name="GdCube" type="StaticBody3D" parent="Geometry" unique_id=1932518128]
@@ -1340,7 +1299,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.14657, 0, -6.64324)
 
 [node name="VerletRope3D" type="MeshInstance3D" parent="Rope3D" unique_id=1990866887]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.25194, 5.37356, 1.44723)
-mesh = SubResource("ArrayMesh_wqhua")
+mesh = SubResource("ArrayMesh_h5y86")
 skeleton = NodePath("../..")
 script = ExtResource("51_2e0mj")
 stop_point = Vector3(0, -5, 0)

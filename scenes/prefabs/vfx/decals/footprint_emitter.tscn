@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bumkyv40hi7vw"]
+
+[ext_resource type="Script" uid="uid://djbo86c26gttk" path="res://src/scripts/components/emitters/surface_decal_emitter.gd" id="1_yu6yl"]
+[ext_resource type="Script" uid="uid://buc6kmw7p1a6e" path="res://src/scripts/data/surface/surface_decal_set.gd" id="2_2hytw"]
+[ext_resource type="Script" uid="uid://cr3ntf2p2lw23" path="res://src/scripts/components/emitters/surface_audio_emitter.gd" id="2_kkmf2"]
+
+[sub_resource type="Resource" id="Resource_2ms6o"]
+script = ExtResource("2_2hytw")
+metadata/_custom_type_script = "uid://buc6kmw7p1a6e"
+
+[node name="FootprintEmitter" type="Node3D" unique_id=1854479859]
+
+[node name="SurfaceDecalEmitter" type="Node3D" parent="." unique_id=1167200761 node_paths=PackedStringArray("foot_probe")]
+script = ExtResource("1_yu6yl")
+decal_set = SubResource("Resource_2ms6o")
+foot_probe = NodePath("../RayCast3D")
+metadata/_custom_type_script = "uid://djbo86c26gttk"
+
+[node name="SurfaceAudioEmitter" type="Node3D" parent="." unique_id=293018081]
+script = ExtResource("2_kkmf2")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=510630714]

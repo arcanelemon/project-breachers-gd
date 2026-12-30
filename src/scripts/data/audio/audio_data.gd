@@ -1,4 +1,4 @@
-class_name Sound
+class_name AudioData
 extends Resource
 
 @export var audio_type: Types.AudioType

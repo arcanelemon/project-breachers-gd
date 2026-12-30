@@ -1,11 +1,11 @@
 [gd_resource type="Resource" script_class="MeleeBlueprint" format=3 uid="uid://bdfkpysb8u6uy"]
 
-[ext_resource type="Script" uid="uid://cu07xsrjra67q" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_attack_profile.gd" id="1_de8it"]
-[ext_resource type="Script" uid="uid://dgo450puoriu0" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_pattern_profile.gd" id="1_xmj7s"]
-[ext_resource type="Script" uid="uid://6nputctguw3x" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_block_profile.gd" id="2_7aki4"]
-[ext_resource type="Script" uid="uid://bq2jgn5qquapo" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_strike_profile.gd" id="2_i6ebf"]
-[ext_resource type="Script" uid="uid://dsn8wvso010h" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_parry_profile.gd" id="3_xmj7s"]
-[ext_resource type="Script" uid="uid://ttm3k7xvgnh0" path="res://src/scripts/data/blueprint/equipment_blueprint/melee_blueprint/melee_blueprint.gd" id="4_i6ebf"]
+[ext_resource type="Script" uid="uid://cu07xsrjra67q" path="res://src/scripts/data/equipment/melee/melee_attack_profile.gd" id="1_de8it"]
+[ext_resource type="Script" uid="uid://dgo450puoriu0" path="res://src/scripts/data/equipment/melee/melee_pattern_profile.gd" id="1_xmj7s"]
+[ext_resource type="Script" uid="uid://6nputctguw3x" path="res://src/scripts/data/equipment/melee/melee_block_profile.gd" id="2_7aki4"]
+[ext_resource type="Script" uid="uid://bq2jgn5qquapo" path="res://src/scripts/data/equipment/melee/melee_strike_profile.gd" id="2_i6ebf"]
+[ext_resource type="Script" uid="uid://dsn8wvso010h" path="res://src/scripts/data/equipment/melee/melee_parry_profile.gd" id="3_xmj7s"]
+[ext_resource type="Script" uid="uid://ttm3k7xvgnh0" path="res://src/scripts/data/equipment/melee/melee_blueprint.gd" id="4_i6ebf"]
 
 [sub_resource type="Resource" id="Resource_cfyl5"]
 script = ExtResource("2_i6ebf")

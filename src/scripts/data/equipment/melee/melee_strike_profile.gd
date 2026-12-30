@@ -6,7 +6,7 @@ extends Resource
 @export var input_window: Vector2
 
 @export_group("Effects")
-@export var strike_sound: Sound
+@export var strike_sound: AudioData
 
 @export_group("Animation")
 @export var animation_name: String

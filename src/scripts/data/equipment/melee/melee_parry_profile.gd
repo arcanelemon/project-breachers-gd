@@ -7,4 +7,4 @@ extends Resource
 ## and the 'y' component represents the end time of the pary window. If a hit is registered outside
 ## of this window, it is eligible for riposte.
 @export var window: Vector2
-@export var sound: Sound
+@export var sound: AudioData

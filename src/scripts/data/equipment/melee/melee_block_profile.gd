@@ -15,4 +15,4 @@ extends Resource
 @export var pip_regen_rate: float
 ## The time in seconds after block break has occured before another action can be executed.
 @export var stagger_duration: float
-@export var blocked_sound: Sound
+@export var blocked_sound: AudioData

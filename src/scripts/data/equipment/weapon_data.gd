@@ -1,4 +1,4 @@
-class_name WeaponBlueprint
+class_name WeaponBlueprint # TODO: rename -> WeaponData
 extends EquipmentBlueprint
 
 @export var damage: int

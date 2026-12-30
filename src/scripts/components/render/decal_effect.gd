@@ -2,13 +2,13 @@
 class_name DecalEffect
 extends Node3D
 
-@export var blueprint: DecalEffectBlueprint:
+@export var data: DecalData:
 	set(value):
-		if blueprint == value:
+		if data == value:
 			return
-		_disconnect_blueprint()
-		blueprint = value
-		_connect_blueprint()
+		_disconnect_data()
+		data = value
+		_connect_data()
 		_refresh()
 @export_tool_button("Reset", "res://assets/icons/editor/reset_icon.svg") var reset: Callable = _refresh
 
@@ -16,15 +16,15 @@ extends Node3D
 var _lifetime: float
 var _decal: Node3D
 
-func _init(blueprint: DecalEffectBlueprint = DecalEffectBlueprint.new()) -> void:
-	self.blueprint = blueprint
+func _init(data: DecalData = DecalData.new()) -> void:
+	self.data = data
 
 func _exit_tree() -> void:
-	_disconnect_blueprint()
+	_disconnect_data()
 	_cleanup()
 
 func _ready() -> void:
-	if blueprint == null:
+	if data == null:
 		return
 	
 	for child in get_children(true):
@@ -32,36 +32,36 @@ func _ready() -> void:
 			_decal = child
 			break
 	
-	_connect_blueprint()
+	_connect_data()
 	_refresh()
 
 func _process(delta: float) -> void:
-	if blueprint == null or Engine.is_editor_hint():
+	if data == null or Engine.is_editor_hint():
 		return
 	
-	if blueprint.expires:
+	if data.expires:
 		_lifetime += delta
-		if _lifetime > blueprint.lifetime:
+		if _lifetime > data.lifetime:
 			queue_free()
 	
-	if blueprint.color_over_life:
-		var t: float = _lifetime / max(blueprint.lifetime, Math.Constants.EP)
-		var color: Color = blueprint.color_gradient.sample(t)
-		blueprint.render_profile.apply_tint(_decal, color)
+	if data.color_over_life:
+		var t: float = _lifetime / max(data.lifetime, Math.Constants.EP)
+		var color: Color = data.color_gradient.sample(t)
+		data.render_profile.apply_tint(_decal, color)
 
 func _refresh() -> void:
 	_cleanup()
 	_build()
 
 func _build() -> void:
-	if blueprint == null or blueprint.render_profile == null:
+	if data == null or data.render_profile == null:
 		return
 	
-	match blueprint.render_profile.get_render_mode():
+	match data.render_profile.get_render_mode():
 		RenderProfile.RenderMode.QUAD:
-			_decal = blueprint.render_profile.build(blueprint.size)
+			_decal = data.render_profile.build(data.size)
 		_:
-			_decal = blueprint.render_profile.build(blueprint.size)
+			_decal = data.render_profile.build(data.size)
 	
 	_decal.set_meta(Meta.GENERATED, true)
 	add_child(_decal, INTERNAL_MODE_FRONT)
@@ -82,19 +82,19 @@ func _cleanup() -> void:
 	_decal = null
 
 
-func _connect_blueprint() -> void:
-	if blueprint == null:
+func _connect_data() -> void:
+	if data == null:
 		return
 	
-	if !blueprint.changed.is_connected(_on_blueprint_changed):
-		blueprint.changed.connect(_on_blueprint_changed)
+	if !data.changed.is_connected(_on_data_changed):
+		data.changed.connect(_on_data_changed)
 
-func _disconnect_blueprint() -> void:
-	if blueprint == null:
+func _disconnect_data() -> void:
+	if data == null:
 		return
 	
-	if blueprint.changed.is_connected(_on_blueprint_changed):
-		blueprint.changed.disconnect(_on_blueprint_changed)
+	if data.changed.is_connected(_on_data_changed):
+		data.changed.disconnect(_on_data_changed)
 
-func _on_blueprint_changed() -> void:
+func _on_data_changed() -> void:
 	_refresh()

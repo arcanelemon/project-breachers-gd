@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://f31piu8glrun"]
+
+[ext_resource type="PackedScene" uid="uid://c2gasknb4lefg" path="res://scenes/prefabs/world/box.tscn" id="1_saxes"]
+[ext_resource type="PackedScene" uid="uid://bumkyv40hi7vw" path="res://scenes/prefabs/vfx/decals/footprint_emitter.tscn" id="2_00wvk"]
+
+[node name="World" type="Node3D" unique_id=636224752]
+
+[node name="Box" parent="." unique_id=1683270895 instance=ExtResource("1_saxes")]
+
+[node name="FootprintEmitter" parent="." unique_id=1854479859 instance=ExtResource("2_00wvk")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1879891523]
+transform = Transform3D(0.7071067, 0.26987958, -0.6535786, 0, 0.9242997, 0.38166738, 0.7071067, -0.26987958, 0.6535785, -4, 6.924, 4.567)
+current = true

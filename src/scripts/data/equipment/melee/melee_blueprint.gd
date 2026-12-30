@@ -7,5 +7,5 @@ extends EquipmentBlueprint
 @export var parry_profile: MeleeParryProfile
 
 @export_group("Hit")
-@export var hit_sounds: SurfaceSoundSet
-@export var hit_decals: SurfaceDecalEffectSet
+@export var hit_sounds: SurfaceAudioSet
+@export var hit_decals: SurfaceDecalSet

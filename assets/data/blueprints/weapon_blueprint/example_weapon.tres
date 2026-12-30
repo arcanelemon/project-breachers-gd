@@ -1,6 +1,6 @@
-[gd_resource type="Resource" script_class="WeaponBlueprint" load_steps=2 format=3 uid="uid://c8k4m813d6xl0"]
+[gd_resource type="Resource" script_class="WeaponBlueprint" format=3 uid="uid://c8k4m813d6xl0"]
 
-[ext_resource type="Script" uid="uid://cbdkte04prg67" path="res://src/scripts/data/blueprint/equipment_blueprint/weapon_blueprint.gd" id="1_dbkpt"]
+[ext_resource type="Script" uid="uid://cbdkte04prg67" path="res://src/scripts/data/equipment/weapon_data.gd" id="1_dbkpt"]
 
 [resource]
 script = ExtResource("1_dbkpt")

@@ -52,11 +52,11 @@ func _calc_move(velocity: Vector3, basis: Basis, normal: Vector3, delta: float, 
 	var full_dir: Vector3 = (strafe_axis + forward_axis).normalized()
 	
 	# apply strafe factor
-	full_dir = VectorUtils.Scaling.scale_axis(full_dir, strafe_axis, strafe_factor)
+	full_dir = VectorUtils.scale_axis(full_dir, strafe_axis, strafe_factor)
 	
 	if _move_dir.y < 0:
 		# apply back factor
-		full_dir = VectorUtils.Scaling.scale_axis(full_dir, forward_axis, back_factor)
+		full_dir = VectorUtils.scale_axis(full_dir, forward_axis, back_factor)
 	
 	# project onto ground normal
 	full_dir = full_dir.slide(normal)
