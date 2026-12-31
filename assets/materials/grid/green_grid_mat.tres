@@ -1,6 +1,6 @@
-[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://88yklg4ys5l8"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://88yklg4ys5l8"]
 
-[ext_resource type="Texture2D" uid="uid://cpp05glnt405c" path="res://assets/textures/grid/Green/texture_02.png" id="1_m5b8y"]
+[ext_resource type="Texture2D" uid="uid://cpp05glnt405c" path="res://assets/textures/prototype/kenney_prototype-textures/Green/texture_02.png" id="1_m5b8y"]
 
 [resource]
 resource_name = "Material"

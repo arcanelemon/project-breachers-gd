@@ -2,13 +2,217 @@
 
 [ext_resource type="PackedScene" uid="uid://c2gasknb4lefg" path="res://scenes/prefabs/world/box.tscn" id="1_saxes"]
 [ext_resource type="PackedScene" uid="uid://bumkyv40hi7vw" path="res://scenes/prefabs/vfx/decals/footprint_emitter.tscn" id="2_00wvk"]
+[ext_resource type="Texture2D" uid="uid://b3c7vfd6wvxu8" path="res://assets/textures/prototype/kenney_prototype-textures/Light/texture_08.png" id="2_tb6eq"]
+[ext_resource type="Script" uid="uid://dhfm1wot6t2cj" path="res://src/scripts/camera/orbit_camera_3d.gd" id="5_vdwd8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qisj6"]
+albedo_color = Color(0.56636655, 0.45440763, 0.91286737, 1)
+albedo_texture = ExtResource("2_tb6eq")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_s2pbr"]
+material = SubResource("StandardMaterial3D_qisj6")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vdwd8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kkx72"]
+albedo_color = Color(0.22449988, 0.60389227, 0.39266342, 1)
+albedo_texture = ExtResource("2_tb6eq")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_jooid"]
+material = SubResource("StandardMaterial3D_kkx72")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g2djc"]
+albedo_color = Color(0.45072216, 0.3017805, 0.26380083, 1)
+albedo_texture = ExtResource("2_tb6eq")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_kkx72"]
+material = SubResource("StandardMaterial3D_g2djc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jooid"]
+albedo_color = Color(0.7098425, 0.60449165, 0.45900947, 1)
+albedo_texture = ExtResource("2_tb6eq")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_qisj6"]
+material = SubResource("StandardMaterial3D_jooid")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ekyta"]
+albedo_color = Color(0.57507443, 0.032769244, 0.32618585, 1)
+albedo_texture = ExtResource("2_tb6eq")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_g2djc"]
+material = SubResource("StandardMaterial3D_ekyta")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tb6eq"]
+albedo_color = Color(0.4630682, 0.4630682, 0.4630682, 1)
+albedo_texture = ExtResource("2_tb6eq")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_vdwd8"]
+material = SubResource("StandardMaterial3D_tb6eq")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_srarq"]
+albedo_color = Color(0.846616, 0.846616, 0.8466159, 1)
+albedo_texture = ExtResource("2_tb6eq")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_tb6eq"]
+material = SubResource("StandardMaterial3D_srarq")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vdwd8"]
+albedo_color = Color(0, 0.5164844, 0.90783715, 1)
+albedo_texture = ExtResource("2_tb6eq")
+uv1_triplanar = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_ekyta"]
+material = SubResource("StandardMaterial3D_vdwd8")
+
+[sub_resource type="BoxMesh" id="BoxMesh_mlgj5"]
+size = Vector3(0.5, 0.5, 0.5)
 
 [node name="World" type="Node3D" unique_id=636224752]
 
 [node name="Box" parent="." unique_id=1683270895 instance=ExtResource("1_saxes")]
 
-[node name="FootprintEmitter" parent="." unique_id=1854479859 instance=ExtResource("2_00wvk")]
+[node name="Test" type="Node3D" parent="." unique_id=411105694]
 
-[node name="Camera3D" type="Camera3D" parent="." unique_id=1879891523]
-transform = Transform3D(0.7071067, 0.26987958, -0.6535786, 0, 0.9242997, 0.38166738, 0.7071067, -0.26987958, 0.6535785, -4, 6.924, 4.567)
+[node name="Default" type="StaticBody3D" parent="Test" unique_id=591251083]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Test/Default" unique_id=855433094]
+mesh = SubResource("BoxMesh_s2pbr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Test/Default" unique_id=1440490096]
+shape = SubResource("BoxShape3D_vdwd8")
+
+[node name="Label3D" type="Label3D" parent="Test/Default" unique_id=711395270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+text = "Default"
+
+[node name="Dirt" type="StaticBody3D" parent="Test" unique_id=1450146249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.5, 0)
+metadata/surface = "dirt"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Test/Dirt" unique_id=948892810]
+mesh = SubResource("BoxMesh_jooid")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Test/Dirt" unique_id=136524142]
+shape = SubResource("BoxShape3D_vdwd8")
+
+[node name="Label3D" type="Label3D" parent="Test/Dirt" unique_id=565509892]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+text = "Dirt"
+
+[node name="Wood" type="StaticBody3D" parent="Test" unique_id=1636707760]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.5, 0)
+metadata/surface = "wood"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Test/Wood" unique_id=280056971]
+mesh = SubResource("BoxMesh_kkx72")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Test/Wood" unique_id=1051950778]
+shape = SubResource("BoxShape3D_vdwd8")
+
+[node name="Label3D" type="Label3D" parent="Test/Wood" unique_id=119476102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+text = "Wood"
+
+[node name="Gravel" type="StaticBody3D" parent="Test" unique_id=721922461]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.5, 0)
+metadata/surface = "gravel"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Test/Gravel" unique_id=850090317]
+mesh = SubResource("BoxMesh_qisj6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Test/Gravel" unique_id=1438466909]
+shape = SubResource("BoxShape3D_vdwd8")
+
+[node name="Label3D" type="Label3D" parent="Test/Gravel" unique_id=114387198]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+text = "Gravel"
+
+[node name="Carpet" type="StaticBody3D" parent="Test" unique_id=756362861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -2)
+metadata/surface = "carpet"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Test/Carpet" unique_id=583274122]
+mesh = SubResource("BoxMesh_g2djc")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Test/Carpet" unique_id=1094840199]
+shape = SubResource("BoxShape3D_vdwd8")
+
+[node name="Label3D" type="Label3D" parent="Test/Carpet" unique_id=1404112834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+text = "Carpet"
+
+[node name="Metal" type="StaticBody3D" parent="Test" unique_id=127461629]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -4)
+metadata/surface = "metal"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Test/Metal" unique_id=1067507024]
+mesh = SubResource("BoxMesh_vdwd8")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Test/Metal" unique_id=1795725353]
+shape = SubResource("BoxShape3D_vdwd8")
+
+[node name="Label3D" type="Label3D" parent="Test/Metal" unique_id=1756901168]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+text = "Metal"
+
+[node name="Snow" type="StaticBody3D" parent="Test" unique_id=1976986958]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 2)
+metadata/surface = "snow"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Test/Snow" unique_id=1714767599]
+mesh = SubResource("BoxMesh_tb6eq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Test/Snow" unique_id=1468591757]
+shape = SubResource("BoxShape3D_vdwd8")
+
+[node name="Label3D" type="Label3D" parent="Test/Snow" unique_id=573269677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+text = "Snow"
+
+[node name="Water" type="StaticBody3D" parent="Test" unique_id=294483937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.5, 0)
+metadata/surface = "water"
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Test/Water" unique_id=15146838]
+mesh = SubResource("BoxMesh_ekyta")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Test/Water" unique_id=144415859]
+shape = SubResource("BoxShape3D_vdwd8")
+
+[node name="Label3D" type="Label3D" parent="Test/Water" unique_id=937317677]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+text = "Water"
+
+[node name="FootprintEmitter" parent="." unique_id=1854479859 instance=ExtResource("2_00wvk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="OrbitCamera3D" type="Camera3D" parent="." unique_id=1879891523]
+transform = Transform3D(0.7071066, 0.26987955, -0.65357846, 0, 0.9242997, 0.38166732, 0.7071066, -0.26987955, 0.6535784, -4.26988, 5.9997, 4.8368793)
 current = true
+script = ExtResource("5_vdwd8")
+
+[node name="DragTransform3D" type="Node3D" parent="." unique_id=1462393586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="DragTransform3D" unique_id=897525984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+mesh = SubResource("BoxMesh_mlgj5")
+
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="DragTransform3D" unique_id=1164442318]
+remote_path = NodePath("../../FootprintEmitter")
+
+[node name="Area3D" type="Area3D" parent="DragTransform3D" unique_id=793462240]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DragTransform3D/Area3D" unique_id=1761200525]
+
+[node name="CollisionRelay" type="Node3D" parent="." unique_id=1561636216]
+
+[editable path="FootprintEmitter"]

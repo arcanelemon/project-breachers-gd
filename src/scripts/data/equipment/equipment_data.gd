@@ -1,3 +1,4 @@
+@abstract
 class_name EquipmentData
 extends Resource
 
@@ -12,5 +13,5 @@ extends Resource
 ## Build and returns the StatsProfile for this equipment for display on the UI/UX layer. Executing
 ## this method may proceess any property normalization and otherwise calculations that are necessary
 ## to populate its return.
-func get_stats() -> void:
-	push_error("not implemented")
+@abstract
+func get_stats() -> void

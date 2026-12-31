@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c8ilrmckbxxmo"
+path="res://.godot/imported/Steps_tiles-021.ogg-13faefc2b2f6c7ef143f599f17a2e70f.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Tiles/Steps_tiles-021.ogg"
+dest_files=["res://.godot/imported/Steps_tiles-021.ogg-13faefc2b2f6c7ef143f599f17a2e70f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

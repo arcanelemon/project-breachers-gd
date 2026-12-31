@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bop8ntggcmtkq"
+path="res://.godot/imported/Steps_gravel-006.ogg-cf4610467f72d84d1acff23d5f6789f1.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Gravel/Steps_gravel-006.ogg"
+dest_files=["res://.godot/imported/Steps_gravel-006.ogg-cf4610467f72d84d1acff23d5f6789f1.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

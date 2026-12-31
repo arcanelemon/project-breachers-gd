@@ -1,16 +1,14 @@
-@tool
+@abstract
 class_name RenderProfile
 extends Resource
 
 enum RenderMode { DECAL, QUAD, }
 
-func get_render_mode() -> RenderMode:
-	push_error("not implemented")
-	return -1 
+@abstract
+func get_render_mode() -> RenderMode
 
-func build(size: Vector2) -> Node3D:
-	push_error("not implemented")
-	return null
+@abstract
+func build(size: Vector2) -> Node3D
 
-func apply_tint(node: Node3D, color: Color) -> void:
-	push_error("not implemented")
+@abstract
+func apply_tint(node: Node3D, color: Color) -> void

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://0gko2d1dpuad"
+path="res://.godot/imported/Steps_water-017.ogg-01bd7373dc6be0e9f3fe0816964f0c5d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Water/Steps_water-017.ogg"
+dest_files=["res://.godot/imported/Steps_water-017.ogg-01bd7373dc6be0e9f3fe0816964f0c5d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

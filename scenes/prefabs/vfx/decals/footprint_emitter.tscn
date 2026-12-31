@@ -4,20 +4,179 @@
 [ext_resource type="Script" uid="uid://buc6kmw7p1a6e" path="res://src/scripts/data/surface/surface_decal_set.gd" id="2_2hytw"]
 [ext_resource type="Script" uid="uid://cr3ntf2p2lw23" path="res://src/scripts/components/emitters/surface_audio_emitter.gd" id="2_kkmf2"]
 [ext_resource type="Script" uid="uid://x4nvyrhgxm8l" path="res://src/scripts/data/decal/decal_data_set.gd" id="3_2ms6o"]
+[ext_resource type="Script" uid="uid://bryo5e0fskba7" path="res://src/scripts/data/decal/decal_data.gd" id="4_thi55"]
+[ext_resource type="Script" uid="uid://ds80eo6sk2nua" path="res://src/scripts/data/surface/surface_audio_set.gd" id="5_2s2c6"]
+[ext_resource type="Resource" uid="uid://ddm55kpa3nc6e" path="res://assets/data/decals/footprint_decal_default.tres" id="5_yf4lq"]
+[ext_resource type="Script" uid="uid://8jg3gslsrtqs" path="res://src/scripts/data/audio/audio_data_set.gd" id="6_h2kei"]
+[ext_resource type="Script" uid="uid://bro8nuamtsyyk" path="res://src/scripts/data/audio/audio_data.gd" id="9_es78y"]
+[ext_resource type="AudioStream" uid="uid://bwfu4hfxe0eq8" path="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Tiles/Steps_tiles-004.ogg" id="10_mogpf"]
+[ext_resource type="AudioStream" uid="uid://cu31jitj6fomh" path="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Dirt/Steps_dirt-001.ogg" id="11_es78y"]
+[ext_resource type="AudioStream" uid="uid://bcxlqncrqyh7k" path="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Wood/Steps_wood-008.ogg" id="12_mogpf"]
+[ext_resource type="AudioStream" uid="uid://yb6a478kepx1" path="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Gravel/Steps_gravel-001.ogg" id="13_v2bxs"]
+[ext_resource type="AudioStream" uid="uid://dd543pod82ry5" path="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Carpet/Steps_carpet-001.ogg" id="14_wlb0t"]
+[ext_resource type="AudioStream" uid="uid://bncc2jpqwbelj" path="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Floor/Steps_floor-001.ogg" id="15_8gbsg"]
+[ext_resource type="AudioStream" uid="uid://b0gwq5hfa3bb5" path="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Snow/Steps_snow-001.ogg" id="16_kjjev"]
+[ext_resource type="AudioStream" uid="uid://dgj3u5ulppbh5" path="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Water/Steps_water-001.ogg" id="17_vui2g"]
 
-[sub_resource type="Resource" id="Resource_2ms6o"]
+[sub_resource type="Resource" id="Resource_v2bxs"]
+script = ExtResource("3_2ms6o")
+decal_set = Array[ExtResource("4_thi55")]([ExtResource("5_yf4lq")])
+metadata/_custom_type_script = "uid://x4nvyrhgxm8l"
+
+[sub_resource type="Resource" id="Resource_4xf82"]
+script = ExtResource("3_2ms6o")
+decal_set = Array[ExtResource("4_thi55")]([ExtResource("5_yf4lq")])
+metadata/_custom_type_script = "uid://x4nvyrhgxm8l"
+
+[sub_resource type="Resource" id="Resource_lf4cf"]
+script = ExtResource("3_2ms6o")
+decal_set = Array[ExtResource("4_thi55")]([ExtResource("5_yf4lq")])
+metadata/_custom_type_script = "uid://x4nvyrhgxm8l"
+
+[sub_resource type="Resource" id="Resource_7n4q1"]
+script = ExtResource("3_2ms6o")
+decal_set = Array[ExtResource("4_thi55")]([ExtResource("5_yf4lq")])
+metadata/_custom_type_script = "uid://x4nvyrhgxm8l"
+
+[sub_resource type="Resource" id="Resource_ks3lt"]
+script = ExtResource("3_2ms6o")
+decal_set = Array[ExtResource("4_thi55")]([ExtResource("5_yf4lq")])
+metadata/_custom_type_script = "uid://x4nvyrhgxm8l"
+
+[sub_resource type="Resource" id="Resource_es167"]
+script = ExtResource("3_2ms6o")
+decal_set = Array[ExtResource("4_thi55")]([ExtResource("5_yf4lq")])
+metadata/_custom_type_script = "uid://x4nvyrhgxm8l"
+
+[sub_resource type="Resource" id="Resource_8u47w"]
+script = ExtResource("3_2ms6o")
+decal_set = Array[ExtResource("4_thi55")]([ExtResource("5_yf4lq")])
+metadata/_custom_type_script = "uid://x4nvyrhgxm8l"
+
+[sub_resource type="Resource" id="Resource_o5enq"]
+script = ExtResource("3_2ms6o")
+decal_set = Array[ExtResource("4_thi55")]([ExtResource("5_yf4lq")])
+metadata/_custom_type_script = "uid://x4nvyrhgxm8l"
+
+[sub_resource type="Resource" id="Resource_2s2c6"]
 script = ExtResource("2_2hytw")
+surface_set = Dictionary[int, ExtResource("3_2ms6o")]({
+0: SubResource("Resource_v2bxs"),
+1: SubResource("Resource_4xf82"),
+2: SubResource("Resource_lf4cf"),
+3: SubResource("Resource_7n4q1"),
+4: SubResource("Resource_ks3lt"),
+5: SubResource("Resource_es167"),
+6: SubResource("Resource_8u47w"),
+7: SubResource("Resource_o5enq")
+})
 metadata/_custom_type_script = "uid://buc6kmw7p1a6e"
+
+[sub_resource type="Resource" id="Resource_wlb0t"]
+script = ExtResource("9_es78y")
+audio_stream = ExtResource("10_mogpf")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"
+
+[sub_resource type="Resource" id="Resource_7nxg6"]
+script = ExtResource("6_h2kei")
+audio_set = Array[ExtResource("9_es78y")]([SubResource("Resource_wlb0t")])
+metadata/_custom_type_script = "uid://8jg3gslsrtqs"
+
+[sub_resource type="Resource" id="Resource_8gbsg"]
+script = ExtResource("9_es78y")
+audio_stream = ExtResource("11_es78y")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"
+
+[sub_resource type="Resource" id="Resource_kjjev"]
+script = ExtResource("6_h2kei")
+audio_set = Array[ExtResource("9_es78y")]([SubResource("Resource_8gbsg")])
+metadata/_custom_type_script = "uid://8jg3gslsrtqs"
+
+[sub_resource type="Resource" id="Resource_vui2g"]
+script = ExtResource("9_es78y")
+audio_stream = ExtResource("12_mogpf")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"
+
+[sub_resource type="Resource" id="Resource_qdwjh"]
+script = ExtResource("6_h2kei")
+audio_set = Array[ExtResource("9_es78y")]([SubResource("Resource_vui2g")])
+metadata/_custom_type_script = "uid://8jg3gslsrtqs"
+
+[sub_resource type="Resource" id="Resource_571va"]
+script = ExtResource("9_es78y")
+audio_stream = ExtResource("13_v2bxs")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"
+
+[sub_resource type="Resource" id="Resource_ea53u"]
+script = ExtResource("6_h2kei")
+audio_set = Array[ExtResource("9_es78y")]([SubResource("Resource_571va")])
+metadata/_custom_type_script = "uid://8jg3gslsrtqs"
+
+[sub_resource type="Resource" id="Resource_g74x1"]
+script = ExtResource("9_es78y")
+audio_stream = ExtResource("14_wlb0t")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"
+
+[sub_resource type="Resource" id="Resource_6rkne"]
+script = ExtResource("6_h2kei")
+audio_set = Array[ExtResource("9_es78y")]([SubResource("Resource_g74x1")])
+metadata/_custom_type_script = "uid://8jg3gslsrtqs"
+
+[sub_resource type="Resource" id="Resource_lyn0a"]
+script = ExtResource("9_es78y")
+audio_stream = ExtResource("15_8gbsg")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"
+
+[sub_resource type="Resource" id="Resource_sko8c"]
+script = ExtResource("6_h2kei")
+audio_set = Array[ExtResource("9_es78y")]([SubResource("Resource_lyn0a")])
+metadata/_custom_type_script = "uid://8jg3gslsrtqs"
+
+[sub_resource type="Resource" id="Resource_wlc1c"]
+script = ExtResource("9_es78y")
+audio_stream = ExtResource("16_kjjev")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"
+
+[sub_resource type="Resource" id="Resource_8vy6v"]
+script = ExtResource("6_h2kei")
+audio_set = Array[ExtResource("9_es78y")]([SubResource("Resource_wlc1c")])
+metadata/_custom_type_script = "uid://8jg3gslsrtqs"
+
+[sub_resource type="Resource" id="Resource_yu2dy"]
+script = ExtResource("9_es78y")
+audio_stream = ExtResource("17_vui2g")
+metadata/_custom_type_script = "uid://bro8nuamtsyyk"
+
+[sub_resource type="Resource" id="Resource_pxax3"]
+script = ExtResource("6_h2kei")
+audio_set = Array[ExtResource("9_es78y")]([SubResource("Resource_yu2dy")])
+metadata/_custom_type_script = "uid://8jg3gslsrtqs"
+
+[sub_resource type="Resource" id="Resource_0mtde"]
+script = ExtResource("5_2s2c6")
+surface_set = Dictionary[int, ExtResource("6_h2kei")]({
+0: SubResource("Resource_7nxg6"),
+1: SubResource("Resource_kjjev"),
+2: SubResource("Resource_qdwjh"),
+3: SubResource("Resource_ea53u"),
+4: SubResource("Resource_6rkne"),
+5: SubResource("Resource_sko8c"),
+6: SubResource("Resource_8vy6v"),
+7: SubResource("Resource_pxax3")
+})
+metadata/_custom_type_script = "uid://ds80eo6sk2nua"
 
 [node name="FootprintEmitter" type="Node3D" unique_id=1854479859]
 
-[node name="SurfaceDecalEmitter" type="Node3D" parent="." unique_id=1167200761 node_paths=PackedStringArray("foot_probe")]
+[node name="SurfaceDecalEmitter" type="Node3D" parent="." unique_id=1167200761 node_paths=PackedStringArray("surface_probe")]
 script = ExtResource("1_yu6yl")
-decal_set = SubResource("Resource_2ms6o")
-foot_probe = NodePath("../RayCast3D")
+decal_set = SubResource("Resource_2s2c6")
+surface_probe = NodePath("../RayCast3D")
 metadata/_custom_type_script = "uid://djbo86c26gttk"
 
-[node name="SurfaceAudioEmitter" type="Node3D" parent="." unique_id=293018081]
+[node name="SurfaceAudioEmitter" type="Node3D" parent="." unique_id=293018081 node_paths=PackedStringArray("surface_probe")]
 script = ExtResource("2_kkmf2")
+audio_set = SubResource("Resource_0mtde")
+surface_probe = NodePath("../RayCast3D")
 
 [node name="RayCast3D" type="RayCast3D" parent="." unique_id=510630714]

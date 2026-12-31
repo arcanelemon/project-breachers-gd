@@ -25,10 +25,7 @@ func play(key: String):
 	var player: AudioStreamPlayer3D = _players[_player_idx]
 	player.stop()
 	
-	var audio: AudioData = audio_map[key]
-	player.stream = audio.audio_stream
-	player.pitch_scale = randf_range(audio.pitch_range.x, audio.pitch_range.y)
-	player.volume_db = randf_range(audio.volume_range.x, audio.volume_range.y)
+	audio_map[key].copy(player) # TODO: revisit me! Verify this works.
 	player.play()
 
 func play_random():

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bmsnrury8e27"
+path="res://.godot/imported/Steps_wood-011.ogg-a42766f3a17d0303bef2e61c7af78bb2.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Wood/Steps_wood-011.ogg"
+dest_files=["res://.godot/imported/Steps_wood-011.ogg-a42766f3a17d0303bef2e61c7af78bb2.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

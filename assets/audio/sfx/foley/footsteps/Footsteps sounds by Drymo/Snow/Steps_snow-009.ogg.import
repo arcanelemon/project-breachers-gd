@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dfxrpqsv4j1y7"
+path="res://.godot/imported/Steps_snow-009.ogg-ab76c39f4873d6cf204c769b18b4d8ae.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Snow/Steps_snow-009.ogg"
+dest_files=["res://.godot/imported/Steps_snow-009.ogg-ab76c39f4873d6cf204c769b18b4d8ae.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

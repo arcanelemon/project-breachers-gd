@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dvbn87l8h8k1l"
+path="res://.godot/imported/Steps_carpet-021.ogg-6863767613ae0423b2c25e37bf1cf534.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Carpet/Steps_carpet-021.ogg"
+dest_files=["res://.godot/imported/Steps_carpet-021.ogg-6863767613ae0423b2c25e37bf1cf534.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

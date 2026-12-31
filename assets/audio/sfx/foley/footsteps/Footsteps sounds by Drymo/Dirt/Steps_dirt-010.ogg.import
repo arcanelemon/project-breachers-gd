@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cw3e62hgux3ef"
+path="res://.godot/imported/Steps_dirt-010.ogg-b50341a9fe4570cbadfcb0259a121125.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Dirt/Steps_dirt-010.ogg"
+dest_files=["res://.godot/imported/Steps_dirt-010.ogg-b50341a9fe4570cbadfcb0259a121125.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

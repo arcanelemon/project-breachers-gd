@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bk3i0ghmy0p67"
+path="res://.godot/imported/Steps_floor-018.ogg-6a194bf1c5a4503190eec61ddcb7b50c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/sfx/foley/footsteps/Footsteps sounds by Drymo/Floor/Steps_floor-018.ogg"
+dest_files=["res://.godot/imported/Steps_floor-018.ogg-6a194bf1c5a4503190eec61ddcb7b50c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
