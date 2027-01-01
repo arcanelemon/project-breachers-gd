@@ -3,7 +3,10 @@
 [ext_resource type="PackedScene" uid="uid://c2gasknb4lefg" path="res://scenes/prefabs/world/box.tscn" id="1_saxes"]
 [ext_resource type="PackedScene" uid="uid://bumkyv40hi7vw" path="res://scenes/prefabs/vfx/decals/footprint_emitter.tscn" id="2_00wvk"]
 [ext_resource type="Texture2D" uid="uid://b3c7vfd6wvxu8" path="res://assets/textures/prototype/kenney_prototype-textures/Light/texture_08.png" id="2_tb6eq"]
-[ext_resource type="Script" uid="uid://dhfm1wot6t2cj" path="res://src/scripts/camera/orbit_camera_3d.gd" id="5_vdwd8"]
+[ext_resource type="Script" uid="uid://dmni7nl2tyj7f" path="res://src/scripts/components/transform/orbit_transform_3d.gd" id="4_ekyta"]
+[ext_resource type="Script" uid="uid://cf4cich6s84st" path="res://src/scripts/components/transform/drag_area_3d.gd" id="5_ekyta"]
+[ext_resource type="Script" uid="uid://dsivurslf83w" path="res://src/scripts/components/transform/drag_plane_3d.gd" id="5_g2djc"]
+[ext_resource type="Script" uid="uid://bonon82r8m7sj" path="res://src/scripts/components/collision/collision_relay.gd" id="7_g2djc"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qisj6"]
 albedo_color = Color(0.56636655, 0.45440763, 0.91286737, 1)
@@ -70,6 +73,8 @@ uv1_triplanar = true
 
 [sub_resource type="BoxMesh" id="BoxMesh_ekyta"]
 material = SubResource("StandardMaterial3D_vdwd8")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ekyta"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_mlgj5"]
 size = Vector3(0.5, 0.5, 0.5)
@@ -194,25 +199,36 @@ text = "Water"
 [node name="FootprintEmitter" parent="." unique_id=1854479859 instance=ExtResource("2_00wvk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 
-[node name="OrbitCamera3D" type="Camera3D" parent="." unique_id=1879891523]
+[node name="OrbitTransform3D" type="Node3D" parent="." unique_id=1268639003]
 transform = Transform3D(0.7071066, 0.26987955, -0.65357846, 0, 0.9242997, 0.38166732, 0.7071066, -0.26987955, 0.6535784, -4.26988, 5.9997, 4.8368793)
+script = ExtResource("4_ekyta")
+
+[node name="Camera3D" type="Camera3D" parent="OrbitTransform3D" unique_id=1879891523]
+transform = Transform3D(1.0000004, 0, 8.940697e-08, 0, 1, -1.4901161e-08, 0, 0, 1.0000002, 0, 0, 0)
 current = true
-script = ExtResource("5_vdwd8")
+size = 9.07
 
-[node name="DragTransform3D" type="Node3D" parent="." unique_id=1462393586]
+[node name="DragPlane3D" type="Node3D" parent="." unique_id=2103454494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+script = ExtResource("5_g2djc")
+draw_debug = true
+
+[node name="DragArea3D" type="Area3D" parent="." unique_id=97587844 node_paths=PackedStringArray("drag_plane")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+script = ExtResource("5_ekyta")
+drag_plane = NodePath("../DragPlane3D")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="DragTransform3D" unique_id=897525984]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DragArea3D" unique_id=1761200525]
+shape = SubResource("BoxShape3D_ekyta")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="DragArea3D" unique_id=897525984]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
 mesh = SubResource("BoxMesh_mlgj5")
 
-[node name="RemoteTransform3D" type="RemoteTransform3D" parent="DragTransform3D" unique_id=1164442318]
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="DragArea3D" unique_id=1164442318]
 remote_path = NodePath("../../FootprintEmitter")
 
-[node name="Area3D" type="Area3D" parent="DragTransform3D" unique_id=793462240]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="DragTransform3D/Area3D" unique_id=1761200525]
-
 [node name="CollisionRelay" type="Node3D" parent="." unique_id=1561636216]
+script = ExtResource("7_g2djc")
 
 [editable path="FootprintEmitter"]

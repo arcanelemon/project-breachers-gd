@@ -13,7 +13,7 @@ func apply_damage(context: DamageContext) -> DamageReceipt:
 	var receipt: DamageReceipt = DamageReceipt.new()
 	receipt.damage_id = entity_root.get_entity_id()
 	receipt.affiliation = entity_root.affiliation
-	receipt.surface = Types.SurfaceType.BODY
+	receipt.surface = Types.Surface.Type.BODY
 	receipt.result = Types.DamageResult.CONFIRMED
 	return receipt
 

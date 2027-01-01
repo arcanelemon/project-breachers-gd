@@ -1,0 +1,2 @@
+class_name CollisionRelay
+extends Node3D

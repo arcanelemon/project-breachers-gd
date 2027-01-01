@@ -7,5 +7,5 @@ extends Resource
 @export var damage_id: int
 
 @export var affiliation: Types.Affiliation = Types.Affiliation.NONE
-@export var surface: Types.SurfaceType
+@export var surface: Types.Surface.Type
 @export var result: Types.DamageResult

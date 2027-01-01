@@ -21,7 +21,8 @@
 				"4c831d27-3c68-46b1-8ec5-9dbff8f5d340",
 				"7361ebb9-b8f6-4a93-8f18-c0416c5822cf",
 				"a2f5604c-fd4d-4765-9112-be77865e1ab8",
-				"4df0a174-e8e7-4450-af49-0fd00a4592c9"
+				"4df0a174-e8e7-4450-af49-0fd00a4592c9",
+				"ba74d228-16b0-4e81-b874-715011293378"
 			]
 		},
 		{
@@ -130,6 +131,18 @@
 			"steps": [
 				{
 					"details": "See Tainted Grail (https://www.youtube.com/watch?v=4-xguLxmUUM)",
+					"done": false
+				}
+			]
+		},
+		{
+			"uuid": "ba74d228-16b0-4e81-b874-715011293378",
+			"title": "Plugins",
+			"description": "",
+			"category": "9e58fd9e-6230-47b4-8f6f-675404020f49",
+			"steps": [
+				{
+					"details": "Generate Copyright Headers (Anti-AI)",
 					"done": false
 				}
 			]

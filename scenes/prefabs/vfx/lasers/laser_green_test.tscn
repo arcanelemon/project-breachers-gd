@@ -3,7 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://b6hpbybg57vbw" path="res://scenes/prefabs/vfx/lasers/laser_green.tscn" id="1_a1i3k"]
 [ext_resource type="Texture2D" uid="uid://cl28h58anhift" path="res://assets/textures/line.png" id="3_g85r5"]
 [ext_resource type="PackedScene" uid="uid://c2gasknb4lefg" path="res://scenes/prefabs/world/box.tscn" id="3_vyupo"]
-[ext_resource type="Script" uid="uid://c8561xiwnjkni" path="res://src/scripts/components/transform/drag_transform_3d.gd" id="4_vyupo"]
+[ext_resource type="Script" uid="uid://c8561xiwnjkni" path="res://src/scripts/components/transform/spin_area_3d.gd" id="4_vyupo"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_vyupo"]
 
@@ -28,6 +28,8 @@ _surfaces = [{
 
 [sub_resource type="BoxMesh" id="BoxMesh_vyupo"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_vyupo"]
+
 [node name="World" type="Node3D" unique_id=636224752]
 
 [node name="Box" parent="." unique_id=1683270895 instance=ExtResource("3_vyupo")]
@@ -49,16 +51,20 @@ mesh = SubResource("ArrayMesh_hdack")
 transform = Transform3D(0.7071067, 0.26987958, -0.6535786, 0, 0.9242997, 0.38166738, 0.7071067, -0.26987958, 0.6535785, -4, 6.924, 4.567)
 current = true
 
-[node name="DragTransform3D" type="Node3D" parent="." unique_id=285814085]
+[node name="SpinArea3D" type="Area3D" parent="." unique_id=1950577759]
 transform = Transform3D(-0.9732198, 0, 0.22931695, 0, 1, 0, -0.22931695, 0, -0.9732198, 0, 1, 0)
 script = ExtResource("4_vyupo")
 inertia_enabled = true
 return_enabled = true
+metadata/_custom_type_script = "uid://c8561xiwnjkni"
 
-[node name="RemoteTransform3D" type="RemoteTransform3D" parent="DragTransform3D" unique_id=1419926579]
+[node name="RemoteTransform3D" type="RemoteTransform3D" parent="SpinArea3D" unique_id=1419926579]
 remote_path = NodePath("../../Laser")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="DragTransform3D" unique_id=639247300]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="SpinArea3D" unique_id=639247300]
 mesh = SubResource("BoxMesh_vyupo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SpinArea3D" unique_id=1420186935]
+shape = SubResource("BoxShape3D_vyupo")
 
 [editable path="Laser"]

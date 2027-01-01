@@ -1,9 +1,11 @@
-class_name DragTransform3D
-extends Node3D
+class_name SpinArea3D
+extends Area3D
 
 @export_group("Drag")
 @export var sensitivity: float = 1
 @export var deadzone: float
+@export_flags("x", "y", "z") var freeze_axis: int # TODO: implement me!
+@export var use_global: bool # TODO: implement me!
 @export_group("Inertia")
 @export var inertia_enabled: bool
 @export var inertia_dampening: float = 5
@@ -16,8 +18,13 @@ extends Node3D
 @onready var _return_transform: Transform3D = transform
 
 var _return_time: float
+var _has_mouse: bool
 var _is_pressed: bool
 var _drag_delta: Vector2
+
+func _ready() -> void:
+	mouse_entered.connect(_on_mouse_entered)
+	mouse_exited.connect(_on_mouse_exited)
 
 func _process(delta: float) -> void:
 	if _is_dragging():
@@ -30,9 +37,18 @@ func _process(delta: float) -> void:
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT:
-			_is_pressed = event.pressed
+			if _has_mouse and event.pressed:
+				_is_pressed = true
+			elif not event.pressed:
+				_is_pressed = false
 	if event is InputEventMouseMotion and _is_pressed:
 		_drag_delta += event.relative
+
+func _on_mouse_entered() -> void:
+	_has_mouse = true
+
+func _on_mouse_exited() -> void:
+	_has_mouse = false
 
 func _is_dragging() -> bool:
 	if not _is_pressed:
